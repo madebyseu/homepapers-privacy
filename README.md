@@ -1,4 +1,4 @@
-# ceparsiv-privacy
+# homepapers-privacy
 
 Homepapers (eski adıyla CepArşiv) Android uygulamasının (`com.seustudios.ceparsiv`) Türkçe ve İngilizce gizlilik politikası web sitesi. Geliştirici/yayıncı: SEU Studios.
 
@@ -10,7 +10,7 @@ Bu depo, Google Play Console'da gizlilik politikası adresi olarak kullanılacak
 
 GitHub Pages etkinleştirildiğinde politika şu adreste yayımlanacaktır:
 
-<https://madebyseu.github.io/ceparsiv-privacy/>
+<https://seustudios.com/homepapers-privacy/> (eski adres `seustudios.com/ceparsiv-privacy/` ve `madebyseu.github.io/ceparsiv-privacy/` buraya yönlenir)
 
 > GitHub Pages henüz etkin değilse bu adres gelecekteki yayın adresidir.
 

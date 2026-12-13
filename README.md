@@ -1,6 +1,6 @@
 # ceparsiv-privacy
 
-CepArşiv Android uygulamasının (`com.seustudios.ceparsiv`) Türkçe gizlilik politikası web sitesi. Geliştirici/yayıncı: SEU Studios.
+Homepapers (eski adıyla CepArşiv) Android uygulamasının (`com.seustudios.ceparsiv`) Türkçe ve İngilizce gizlilik politikası web sitesi. Geliştirici/yayıncı: SEU Studios.
 
 ## Amaç
 

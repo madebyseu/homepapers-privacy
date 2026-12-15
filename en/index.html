@@ -54,7 +54,7 @@
       <h1>Privacy Policy</h1>
       <p class="lead">This policy explains which information Homepapers (formerly CepArşiv), the app developed by SEU Studios, processes, how it stores that information encrypted on your device, and what control you have over your data.</p>
       <ul class="meta">
-        <li><strong>Last updated:</strong> <time datetime="2026-12-13">December 13, 2026</time></li>
+        <li><strong>Last updated:</strong> <time datetime="2026-12-15">December 15, 2026</time></li>
         <li><strong>App package:</strong> com.seustudios.ceparsiv</li>
       </ul>
       <div class="drawer" aria-hidden="true">
@@ -66,10 +66,10 @@
   <main id="content" class="container" tabindex="-1">
     <ul class="summary" aria-label="At a glance">
       <li class="c-green"><strong>No account</strong>There is no user account to create and no sign-in.</li>
-      <li class="c-gold"><strong>No server</strong>The internet is used only by optional family sharing, for the family's Google Drive folder; archive contents are never sent to any Homepapers server.</li>
+      <li class="c-gold"><strong>No server</strong>The internet is used only by optional family sharing (the family's Google Drive folder) and, unless you switch them off, usage statistics; archive contents are never sent to any server.</li>
       <li class="c-clay"><strong>Encrypted on your device</strong>Records are encrypted with SQLCipher (AES-256), documents and photos with AES-256-GCM.</li>
       <li class="c-sage"><strong>Your backup, your choice</strong>The password-protected <code>.cepyedek</code> file is saved only to the location you choose.</li>
-      <li class="c-amber"><strong>No ads or analytics</strong>No advertising, third-party analytics or automatic crash-reporting SDK is included.</li>
+      <li class="c-amber"><strong>No ads, statistics you can switch off</strong>No advertising or automatic crash-reporting SDK is included. Usage statistics (Google Analytics) are on by default and can be switched off in Settings with one tap.</li>
     </ul>
 
     <nav class="toc" aria-labelledby="toc-title">
@@ -80,6 +80,7 @@
         <li class="c-clay"><a href="#data-types">Types of Data Processed</a></li>
         <li class="c-sage"><a href="#on-device-storage">On-Device Storage and Encryption</a></li>
         <li class="c-amber"><a href="#ml-kit">Camera, Document Scanning, OCR and Google ML Kit</a></li>
+        <li class="c-gold"><a href="#statistics">Usage Statistics (Google Analytics)</a></li>
         <li class="c-green"><a href="#third-party">Third-Party Apps and File Selection</a></li>
         <li class="c-gold"><a href="#notifications-biometrics">Notifications, Biometrics and the Home Screen Widget</a></li>
         <li class="c-clay"><a href="#backup">Backup, Export and System Backup</a></li>
@@ -108,8 +109,8 @@
         <ul>
           <li>The app has no user account creation or sign-in.</li>
           <li>SEU Studios operates no cloud system or central server that stores user documents or archive records.</li>
-          <li>The app contains no advertising, third-party analytics or automatic crash-reporting SDK.</li>
-          <li>The <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions exist only for optional family sharing (Premium); unless a family is set up, the app opens no network connection. Connections go only to Google's sign-in service and Google Drive; archive contents are written, encrypted, only to the family's Drive folder and are never sent to any Homepapers server.</li>
+          <li>The app contains no advertising or automatic crash-reporting SDK. It includes Google Analytics for Firebase for usage statistics, which is on by default and can be switched off in Settings at any time (see <a href="#statistics">Usage Statistics</a>).</li>
+          <li>The <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions exist only for optional family sharing (Premium) and usage statistics; without a family and with statistics switched off, the app opens no network connection. For family sharing, connections go only to Google's sign-in service and Google Drive, and for statistics only to Google Analytics; archive contents are written, encrypted, only to the family's Drive folder and are never sent to any Homepapers server.</li>
         </ul>
         <p>The information you enter and the files you add are kept on your device in the storage area reserved for the app. The behaviour, including network behaviour, of document scanning through Google Play services, the bundled ML Kit components, the file providers you choose and the external apps you use to open documents is described in detail in the relevant sections below.</p>
       </section>
@@ -175,9 +176,9 @@
         <p>The "Scan document" option uses the thin <strong>Google ML Kit Document Scanner (<code>play-services-mlkit-document-scanner:16.0.0</code>)</strong> component, which runs in the Google Play services (<code>GmsCore</code>) process on your device; scanned JPEG pages are converted into a local PDF on the device. Google Play services may download the scanner modules through its own infrastructure on first use or when an update is needed. According to Google's official statement, document images and outputs are processed on the device and are not sent to Google servers; however, because <code>GmsCore</code> is a closed-source system component, its internal network and module behaviour at run time cannot be verified with certainty from the Homepapers source code.</p>
         <h3>Data collection, diagnostics, sharing and transfer security</h3>
         <ul>
-          <li><strong>Data collection and scope:</strong> Homepapers' code connects to the internet only for family sharing and only to Google Drive; the app does not collect user content (item records, documents, photos, invoice text, notes) and does not send it to a server.</li>
+          <li><strong>Data collection and scope:</strong> Homepapers connects to the internet only to Google Drive for family sharing and, unless you switch them off, to Google Analytics for usage statistics; the app does not collect user content (item records, documents, photos, invoice text, notes) and does not send it to a server.</li>
           <li><strong>ML Kit technical diagnostics and performance metrics:</strong> The diagnostics channel of the bundled ML Kit models (<code>transport-backend-cct</code>) is switched off in the app, so these models send nothing. According to Google's official <em>ML Kit Android data disclosure</em>, the Google Play services document scanner may generate or collect the following technical categories for troubleshooting and performance monitoring: device information (manufacturer, model, OS version, build, available ML hardware accelerators), app information (<code>com.seustudios.ceparsiv</code> and version), performance metrics (latency, etc.), API configuration (such as image format/resolution), input/output sizes (not the content itself), feature version, event types and error codes. Because ML Kit auto zoom is not enabled in the app, session or barcode position telemetry specific to it is not used.</li>
-          <li><strong>Identifier distinction:</strong> According to Google's official data disclosure, the <strong>bundled</strong> features (OCR and barcode/QR) may collect a <strong>per-installation identifier</strong> that is not intended to uniquely identify the user or the physical device; the <strong>thin</strong> feature running through Google Play services (Document Scanner) may additionally collect a <strong>device identifier</strong> for diagnostics and usage analytics. The bundled ML Kit components run inside Homepapers' process, which has no network permission.</li>
+          <li><strong>Identifier distinction:</strong> According to Google's official data disclosure, the <strong>bundled</strong> features (OCR and barcode/QR) may collect a <strong>per-installation identifier</strong> that is not intended to uniquely identify the user or the physical device; the <strong>thin</strong> feature running through Google Play services (Document Scanner) may additionally collect a <strong>device identifier</strong> for diagnostics and usage analytics. The bundled ML Kit components run inside Homepapers' process; their diagnostics channels are switched off, so they send nothing.</li>
           <li><strong>Data sharing:</strong> According to Google's official ML Kit data disclosure, this technical data collected by the ML Kit SDKs is <strong>not transferred to (not shared with) third parties</strong>. Homepapers does not share user data with third parties either.</li>
           <li><strong>Transfer security:</strong> According to Google's official ML Kit data disclosure, transmitted technical data is encrypted in transit with <strong>HTTPS</strong>.</li>
         </ul>
@@ -190,19 +191,33 @@
         <p>Using document scanning, OCR or the camera-based readers is optional; you can add your documents directly with the file/photo picker and enter records manually.</p>
       </section>
 
-      <section id="third-party" class="c-green" aria-labelledby="third-party-title">
+      <section id="statistics" class="c-gold" aria-labelledby="statistics-title">
         <span class="file-tab" aria-hidden="true">FILE 06</span>
+        <h2 id="statistics-title">Usage Statistics (Google Analytics for Firebase)</h2>
+        <p>To improve the app, Homepapers can count which screens are used; your name, email and archive contents are never part of these counts. This is <strong>on by default</strong>; you are not asked separately. You can switch it off, or back on, at any time with <strong>Settings &gt; Privacy notice &gt; Share usage statistics</strong>; while it is off, no statistics are collected or sent.</p>
+        <ul>
+          <li><strong>Data collected (while the switch is on):</strong> the fixed names of the screens opened (for example "settings", "item detail"), the number and length of sessions, app version, device model, Android version, app language, Premium purchase events that Google Analytics records by itself (product and price) and an approximate country or city that Google derives from the masked IP address. These are linked to a random <strong>app instance ID</strong>.</li>
+          <li><strong>Data not collected:</strong> archive contents (item records, documents, photos, notes, invoice text, search terms), your name, your email address, the advertising ID (Android Advertising ID) and the Android device ID (SSAID). The app assigns you no user ID; Google Signals, advertising and ad personalization are not used.</li>
+          <li><strong>Controller and processor:</strong> SEU Studios decides which data is collected; Google LLC processes it on behalf of SEU Studios with Google Analytics for Firebase and may store it on servers outside Türkiye (international transfer under Article 9 of the Turkish KVKK). If you do not want this transfer, switch the statistics off; while they are off, nothing is sent.</li>
+          <li><strong>Transfer security and retention:</strong> According to Google, the data is encrypted in transit with TLS. Statistics are kept in Google Analytics for <strong>2 months</strong> and then deleted automatically.</li>
+          <li><strong>Turning off and deletion:</strong> When you turn the switch off, collection stops at once and the app instance ID and unsent statistics on the device are deleted. To have statistics that were already sent deleted, write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>.</li>
+        </ul>
+        <p>Google's own information: <a href="https://support.google.com/analytics/answer/11582702" rel="noopener noreferrer">Google Analytics data disclosure</a>, <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+      </section>
+
+      <section id="third-party" class="c-green" aria-labelledby="third-party-title">
+        <span class="file-tab" aria-hidden="true">FILE 07</span>
         <h2 id="third-party-title">Third-Party Apps and File Selection</h2>
         <p>When adding a document, photo or CSV table, you use the Android system photo/file picker. Homepapers reads only the file you select, does not scan your other files and, after copying the source file into the encrypted vault, releases any persistent URI read permissions. The source file stays in the location you selected.</p>
         <p>When you send a PDF or photo from another app with <strong>Share &gt; Homepapers</strong>, Homepapers reads only the shared file and opens it in the add document screen; the file is not added to the archive until you save it. If App Lock is on, the file is shown after authentication.</p>
         <p>When you open a document in an external viewer or share a PDF/CSV report or a QR label, the file is passed through <code>FileProvider</code> only to the target app you select, with a temporary read permission.</p>
         <p><strong>Homepapers Premium (in-app purchase):</strong> You buy Premium through Google Play; Google Play takes the payment and handles it under <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a> and the <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play terms</a>. Homepapers never sees your card, name or email address. Through the Google Play Billing Library the app only asks which Premium product you own and keeps that answer (the product and when it was last confirmed) on the device; purchase information is not sent to SEU Studios and your archive records are not transferred anywhere in the process. The Play Store app on your device makes the purchase connection. A family's founder shares Premium with the family: the other members' phones read the founder's Premium end date from the encrypted family file. You can manage or cancel your subscription in Google Play under Payments &amp; subscriptions.</p>
-        <p><strong>Family sharing (Homepapers Premium, Google Drive):</strong> Family sharing stays off until you found or join a family; if you do not use it, the app makes no network connection. When you use it, you sign in with your Google account; Homepapers asks Google only for access to the files it creates or that you select in Google's file picker (<code>drive.file</code>) and cannot see anything else in your Drive. The Google account you chose is remembered on the device. The family's records (items, documents, cover photos, warranties, service records, reminders, tags, locations and important marks), the names members choose and their phones' public keys are kept in a folder in the founder's Google Drive; the founder shares that folder with the family in Google Drive, where members can see each other's Google accounts. Everything is encrypted on the phone with the family's key (<code>AES-256-GCM</code>) and signed by the member who wrote it (<code>Ed25519</code>) before it is uploaded; Google stores the files but cannot read them. SEU Studios has no server and sees none of this data. The family key is stored on each phone encrypted with an Android Keystore key. The app connects only to Google's sign-in service and Google Drive over HTTPS, when the app opens or after a change; documents and photos wait for Wi-Fi unless you allow mobile data. Leaving the family, being removed or a full reset stops syncing and deletes the family details on the device; your records stay on the device. The files in Drive stay there until the founder deletes the folder in Google Drive. <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a> applies to your Google account and to Google Drive.</p>
+        <p><strong>Family sharing (Homepapers Premium, Google Drive):</strong> Family sharing stays off until you found or join a family; if you do not use it, the app does not connect to Google Drive. When you use it, you sign in with your Google account; Homepapers asks Google only for access to the files it creates or that you select in Google's file picker (<code>drive.file</code>) and cannot see anything else in your Drive. The Google account you chose is remembered on the device. The family's records (items, documents, cover photos, warranties, service records, reminders, tags, locations and important marks), the names members choose and their phones' public keys are kept in a folder in the founder's Google Drive; the founder shares that folder with the family in Google Drive, where members can see each other's Google accounts. Everything is encrypted on the phone with the family's key (<code>AES-256-GCM</code>) and signed by the member who wrote it (<code>Ed25519</code>) before it is uploaded; Google stores the files but cannot read them. SEU Studios has no server and sees none of this data. The family key is stored on each phone encrypted with an Android Keystore key. The app connects only to Google's sign-in service and Google Drive over HTTPS, when the app opens or after a change; documents and photos wait for Wi-Fi unless you allow mobile data. Leaving the family, being removed or a full reset stops syncing and deletes the family details on the device; your records stay on the device. The files in Drive stay there until the founder deletes the folder in Google Drive. <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a> applies to your Google account and to Google Drive.</p>
         <p>The cloud storage providers and external viewer/sharing apps you choose are not operated by SEU Studios; how these apps handle the copies that are opened or saved is subject to their own privacy policies and settings.</p>
       </section>
 
       <section id="notifications-biometrics" class="c-gold" aria-labelledby="notifications-biometrics-title">
-        <span class="file-tab" aria-hidden="true">FILE 07</span>
+        <span class="file-tab" aria-hidden="true">FILE 08</span>
         <h2 id="notifications-biometrics-title">Notifications, Biometrics and the Home Screen Widget</h2>
         <h3>Reminder notifications</h3>
         <p>Reminders are shown with the device's local <code>AlarmManager</code> and notification system; no remote push notification service is used. Not granting notification permission does not prevent reminders from being saved; in that case reminders appear only inside the app. Homepapers does not request the exact alarm permission; reminders are shown with the system's battery-friendly alarm and may drift by a few minutes. Reminders that fall due while the phone is off are reported with a single summary notification at the next launch. In addition to the lead time you choose for a warranty, the optional reminders 7 days before and on the end date are also set up only on the device. Notifications are created as <code>VISIBILITY_PRIVATE</code>; when App Lock is enabled, only a generic alert text (<em>"Homepapers Reminder"</em>) is shown on the lock screen instead of the details.</p>
@@ -213,7 +228,7 @@
       </section>
 
       <section id="backup" class="c-clay" aria-labelledby="backup-title">
-        <span class="file-tab" aria-hidden="true">FILE 08</span>
+        <span class="file-tab" aria-hidden="true">FILE 09</span>
         <h2 id="backup-title">Backup, Export and System Backup</h2>
         <h3>Password-protected manual backup (<code>.cepyedek</code>)</h3>
         <p>A backup is created only when you start it, and is saved to the location you choose as a single encrypted file with the <code>.cepyedek</code> extension (in <code>CPARBAK</code> format). The backup:</p>
@@ -235,9 +250,9 @@
       </section>
 
       <section id="deletion" class="c-sage" aria-labelledby="deletion-title">
-        <span class="file-tab" aria-hidden="true">FILE 09</span>
+        <span class="file-tab" aria-hidden="true">FILE 10</span>
         <h2 id="deletion-title">Data Deletion and Retention</h2>
-        <p>Your data stays only on your device until you delete it or uninstall the app; there is no account or developer server record that needs to be deleted outside the app.</p>
+        <p>Your data stays only on your device until you delete it or uninstall the app; there is no account or developer server record that needs to be deleted outside the app. Usage statistics already sent are kept in Google Analytics for 2 months (see <a href="#statistics">Usage Statistics</a>).</p>
         <ul>
           <li>You can delete items, documents, warranties, service records, locations and reminders inside the app one by one or with multi-select.</li>
           <li>When you delete an item, the documents and reminders linked to it may not be deleted automatically; their links to the item are removed. When you delete a document, the managed encrypted file is deleted if no other record uses it. Archiving is not deletion.</li>
@@ -249,7 +264,7 @@
       </section>
 
       <section id="security" class="c-amber" aria-labelledby="security-title">
-        <span class="file-tab" aria-hidden="true">FILE 10</span>
+        <span class="file-tab" aria-hidden="true">FILE 11</span>
         <h2 id="security-title">Data Security</h2>
         <p>Homepapers applies layered protection to your local data:</p>
         <ul>
@@ -262,7 +277,7 @@
       </section>
 
       <section id="support" class="c-green" aria-labelledby="support-title">
-        <span class="file-tab" aria-hidden="true">FILE 11</span>
+        <span class="file-tab" aria-hidden="true">FILE 12</span>
         <h2 id="support-title">Support Contact and Feedback</h2>
         <p>The <strong>Settings &gt; Send feedback</strong> option in the app opens the email app on your device. Only the app version, device manufacturer and model, Android version and app language are added to the prepared draft; your archive records, documents or photos are not added. You can see, edit or delete the draft before sending it; the email reaches us only if you send it.</p>
         <p>When you send a support or privacy email, your email address, your message and the information you include are used only to answer your request and are kept for as long as needed for that purpose. You can ask for our correspondence to be deleted by writing to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>; the storage and backup rules of the email service provider you use also apply.</p>
@@ -273,25 +288,25 @@
       </section>
 
       <section id="children" class="c-gold" aria-labelledby="children-title">
-        <span class="file-tab" aria-hidden="true">FILE 12</span>
+        <span class="file-tab" aria-hidden="true">FILE 13</span>
         <h2 id="children-title">Children's Privacy</h2>
         <p>Homepapers is not designed for children and does not knowingly collect personal data from children; app contents stay only on the device. Children should not include personal information or sensitive documents in support communications. If you have a concern about such a submission, you can write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>.</p>
       </section>
 
       <section id="hosting" class="c-clay" aria-labelledby="hosting-title">
-        <span class="file-tab" aria-hidden="true">FILE 13</span>
+        <span class="file-tab" aria-hidden="true">FILE 14</span>
         <h2 id="hosting-title">Hosting of This Page</h2>
         <p>This page is hosted on GitHub Pages. GitHub may process technical data related to access to the page (for example, IP address) under its own privacy policy. This page uses no cookies, analytics, advertising or external JavaScript.</p>
       </section>
 
       <section id="updates" class="c-sage" aria-labelledby="updates-title">
-        <span class="file-tab" aria-hidden="true">FILE 14</span>
+        <span class="file-tab" aria-hidden="true">FILE 15</span>
         <h2 id="updates-title">Policy Updates</h2>
         <p>We may update this policy when the app's features or the way it processes data change. The current version is always published on this page and the "Last updated" date at the top of the page is changed.</p>
       </section>
 
       <section id="contact" class="c-amber" aria-labelledby="contact-title">
-        <span class="file-tab" aria-hidden="true">FILE 15</span>
+        <span class="file-tab" aria-hidden="true">FILE 16</span>
         <h2 id="contact-title">Contact</h2>
         <p>You can reach us with questions and requests about privacy, data processing or this policy:</p>
         <div class="contact-card">
@@ -306,7 +321,7 @@
     <div class="container">
       <p><strong>Homepapers</strong> · SEU Studios</p>
       <p>Contact: <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> · <a href="../" hreflang="tr" lang="tr">Türkçe sürüm</a></p>
-      <p>Last updated: <time datetime="2026-12-13">December 13, 2026</time></p>
+      <p>Last updated: <time datetime="2026-12-15">December 15, 2026</time></p>
     </div>
   </footer>
 </body>

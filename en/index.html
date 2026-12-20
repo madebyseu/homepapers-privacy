@@ -69,7 +69,7 @@
       <li class="c-gold"><strong>No server</strong>The internet is used only by optional family sharing (Wi-Fi at home and, if wanted, the family's Google Drive folder for those away) and, if you allowed them, usage statistics; archive contents are never sent to any server.</li>
       <li class="c-clay"><strong>Encrypted on your device</strong>Records are encrypted with SQLCipher (AES-256), documents and photos with AES-256-GCM.</li>
       <li class="c-sage"><strong>Your backup, your choice</strong>The <code>.cepyedek</code> file, password-encrypted by default, is saved only to the location you choose.</li>
-      <li class="c-amber"><strong>No ads, statistics only with your OK</strong>No advertising or automatic crash-reporting SDK is included. From version 2.5.1, usage statistics (Google Analytics) stay off until you allow them; the app asks once and you can change your answer in Settings.</li>
+      <li class="c-amber"><strong>No ads, statistics only with your OK</strong>No advertising or automatic crash-reporting SDK is included. Usage statistics (Google Analytics) stay off until you allow them; the app asks once and you can change your answer in Settings.</li>
     </ul>
 
     <nav class="toc" aria-labelledby="toc-title">
@@ -110,7 +110,7 @@
         <ul>
           <li>The app has no user account creation or sign-in.</li>
           <li>SEU Studios operates no cloud system or central server that stores user documents or archive records.</li>
-          <li>The app contains no advertising or automatic crash-reporting SDK. It includes Google Analytics for Firebase for usage statistics, which from version 2.5.1 runs only if you allow it and can be switched off in Settings at any time (see <a href="#statistics">Usage Statistics</a>).</li>
+          <li>The app contains no advertising or automatic crash-reporting SDK. It includes Google Analytics for Firebase for usage statistics, which runs only if you allow it and can be switched off in Settings at any time (see <a href="#statistics">Usage Statistics</a>).</li>
           <li>The <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions exist only for optional family sharing (Premium) and usage statistics; without a family and unless statistics are allowed (or after they are switched off), the app opens no network connection. For family sharing, connections go at home only to the family's phones on the same Wi-Fi (private network addresses) and, when Drive is used, to Google's sign-in service and Google Drive; for statistics only to Google Analytics. Archive contents travel, encrypted, only to the family's phones and the family's Drive folder and are never sent to any Homepapers server. No new permission is requested.</li>
         </ul>
         <p>The information you enter and the files you add are kept on your device in the storage area reserved for the app. The behaviour, including network behaviour, of document scanning through Google Play services, the bundled ML Kit components, the file providers you choose and the external apps you use to open documents is described in detail in the relevant sections below.</p>
@@ -195,7 +195,7 @@
       <section id="statistics" class="c-gold" aria-labelledby="statistics-title">
         <span class="file-tab" aria-hidden="true">FILE 06</span>
         <h2 id="statistics-title">Usage Statistics (Google Analytics for Firebase)</h2>
-        <p>To improve the app, Homepapers can count which screens are used; your name, email and archive contents are never part of these counts. <strong>From version 2.5.1 this stays off until you allow it:</strong> the app asks once on the Home screen, "Share usage statistics?", and nothing is sent unless you tap "Share". In version 2.5.0 and earlier it was on by default; there too you can switch it off. You can switch it off, or back on, at any time with <strong>Settings &gt; Privacy notice &gt; Share usage statistics</strong>; while it is off, no statistics are collected or sent.</p>
+        <p>To improve the app, Homepapers can count which screens are used; your name, email and archive contents are never part of these counts. <strong>This stays off until you allow it:</strong> the app asks once on the Home screen, "Share usage statistics?", and nothing is sent unless you tap "Share". You can switch it off, or back on, at any time with <strong>Settings &gt; Privacy notice &gt; Share usage statistics</strong>; while it is off, no statistics are collected or sent.</p>
         <ul>
           <li><strong>Data collected (while the switch is on):</strong> the fixed names of the screens opened (for example "settings", "item detail"), the number and length of sessions, app version, device model, Android version, app language, Premium purchase events that Google Analytics records by itself (product and price) and an approximate country or city that Google derives from the masked IP address. These are linked to a random <strong>app instance ID</strong>.</li>
           <li><strong>Data not collected:</strong> archive contents (item records, documents, photos, notes, invoice text, search terms), your name, your email address, the advertising ID (Android Advertising ID) and the Android device ID (SSAID). The app assigns you no user ID; Google Signals, advertising and ad personalization are not used.</li>

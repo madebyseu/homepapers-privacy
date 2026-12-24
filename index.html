@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Homepapers Gizlilik Politikası | SEU Studios</title>
-  <meta name="description" content="SEU Studios tarafından geliştirilen Homepapers Android uygulamasının gizlilik politikası: işlenen veriler, cihazda şifreli saklama, kamera/OCR/ML Kit, uygulama kilidi, şifreli yedekleme ve veri silme.">
+  <meta name="description" content="SEU Studios tarafından geliştirilen Homepapers Android uygulamasının gizlilik politikası: hangi bilgiler işlenir, telefonda nasıl şifreli saklanır, aile paylaşımında ne gider, yedekleme ve veri silme.">
   <meta name="theme-color" content="#14281E">
   <link rel="canonical" href="https://seustudios.com/homepapers-privacy/">
   <link rel="alternate" hreflang="tr" href="https://seustudios.com/homepapers-privacy/">
@@ -52,7 +52,7 @@
       </nav>
       <p class="eyebrow">Android uygulaması</p>
       <h1>Gizlilik Politikası</h1>
-      <p class="lead">Bu politika, SEU Studios tarafından geliştirilen Homepapers (eski adıyla CepArşiv) uygulamasının hangi bilgileri işlediğini, bu bilgileri cihazda nasıl şifreleyerek sakladığını ve verileriniz üzerinde hangi kontrollere sahip olduğunuzu açıklar.</p>
+      <p class="lead">Bu politika, SEU Studios tarafından geliştirilen Homepapers (eski adıyla CepArşiv) uygulamasının hangi bilgileri işlediğini, bunları nerede ve nasıl sakladığını ve verileriniz üzerinde neler yapabileceğinizi anlatır.</p>
       <ul class="meta">
         <li><strong>Son güncelleme:</strong> <time datetime="2026-12-24">24 Aralık 2026</time></li>
         <li><strong>Uygulama paketi:</strong> com.seustudios.ceparsiv</li>
@@ -66,9 +66,9 @@
   <main id="icerik" class="container" tabindex="-1">
     <ul class="summary" aria-label="Kısaca">
       <li class="c-green"><strong>Hesap yok</strong>Homepapers hesabı yoktur. Yalnızca aile paylaşımında Google Drive'ı açarsanız Google hesabınızla giriş yaparsınız.</li>
-      <li class="c-gold"><strong>Sunucu yok</strong>Kayıtlarınız bir Homepapers sunucusuna gitmez; böyle bir sunucu yoktur. İnterneti yalnızca isteğe bağlı aile paylaşımı kullanır: bağlı olduğunuz Wi-Fi'deki aile telefonları ve istenirse kurucunun Google Drive'ı, uçtan uca şifreli.</li>
-      <li class="c-clay"><strong>Cihazda şifreli</strong>Kayıtlar SQLCipher (AES-256), belgeler ve fotoğraflar AES-256-GCM ile şifrelenir.</li>
-      <li class="c-sage"><strong>Yedek sizin elinizde</strong>Varsayılan olarak parolayla şifreli <code>.cepyedek</code> dosyası yalnızca seçtiğiniz konuma kaydedilir.</li>
+      <li class="c-gold"><strong>Sunucu yok</strong>Kayıtlarınız bir Homepapers sunucusuna gitmez; böyle bir sunucu yoktur. İnterneti yalnızca isteğe bağlı aile paylaşımı kullanır ve kayıtlar aileye şifreli gider.</li>
+      <li class="c-clay"><strong>Telefonunuzda şifreli</strong>Kayıtlarınız, belgeleriniz ve fotoğraflarınız telefonunuzda şifreli saklanır.</li>
+      <li class="c-sage"><strong>Yedek sizin elinizde</strong>Yedek dosyası yalnızca sizin seçtiğiniz yere kaydedilir ve varsayılan olarak parolanızla şifrelenir.</li>
       <li class="c-amber"><strong>Ücretsiz, reklamsız, istatistiksiz</strong>Uygulama içi satın alma, reklam, kullanım istatistiği veya otomatik çökme raporlama yoktur.</li>
     </ul>
 
@@ -78,20 +78,21 @@
         <li class="c-green"><a href="#yayinci">Yayıncı ve İletişim</a></li>
         <li class="c-gold"><a href="#nasil-calisir">Homepapers Nasıl Çalışır?</a></li>
         <li class="c-clay"><a href="#veri-turleri">İşlenen Veri Türleri</a></li>
-        <li class="c-sage"><a href="#cihazda-saklama">Verilerin Cihazda Saklanması ve Şifreleme</a></li>
-        <li class="c-amber"><a href="#ml-kit">Kamera, Belge Tarama, OCR ve Google ML Kit</a></li>
-        <li class="c-gold"><a href="#istatistik">Kullanım İstatistikleri (eski sürümler)</a></li>
-        <li class="c-green"><a href="#ucuncu-taraf">Üçüncü Taraf Uygulamalar ve Dosya Seçimi</a></li>
-        <li class="c-gold"><a href="#bildirim-biyometri">Bildirimler, Biyometri ve Ana Ekran Widget'ı</a></li>
-        <li class="c-clay"><a href="#yedekleme">Yedekleme, Dışa Aktarım ve Sistem Yedeği</a></li>
-        <li class="c-sage"><a href="#silme">Veri Silme ve Saklama Süresi</a></li>
-        <li class="c-amber"><a href="#guvenlik">Veri Güvenliği</a></li>
-        <li class="c-green"><a href="#destek">Destek İletişimi ve Geri Bildirim</a></li>
-        <li class="c-gold"><a href="#cocuklar">Çocukların Gizliliği</a></li>
-        <li class="c-clay"><a href="#barindirma">Bu Sayfanın Barındırılması</a></li>
-        <li class="c-gold"><a href="#kvkk">KVKK Kapsamında Aydınlatma</a></li>
-        <li class="c-sage"><a href="#guncellemeler">Politika Güncellemeleri</a></li>
-        <li class="c-amber"><a href="#iletisim">İletişim</a></li>
+        <li class="c-sage"><a href="#cihazda-saklama">Verilerin Telefonda Saklanması</a></li>
+        <li class="c-amber"><a href="#ml-kit">Kamera, Belge Tarama ve Yazı Okuma</a></li>
+        <li class="c-green"><a href="#istatistik">Eski Sürümlerdeki İstatistikler</a></li>
+        <li class="c-gold"><a href="#ucuncu-taraf">Dosya Seçme, Paylaşma ve Başka Uygulamalar</a></li>
+        <li class="c-clay"><a href="#aile">Aile Paylaşımı</a></li>
+        <li class="c-sage"><a href="#bildirim-biyometri">Bildirimler, Uygulama Kilidi ve Widget'lar</a></li>
+        <li class="c-amber"><a href="#yedekleme">Yedekleme ve Dışa Aktarma</a></li>
+        <li class="c-green"><a href="#silme">Veri Silme ve Saklama Süresi</a></li>
+        <li class="c-gold"><a href="#guvenlik">Veri Güvenliği</a></li>
+        <li class="c-clay"><a href="#destek">Destek, Güncelleme ve Değerlendirme</a></li>
+        <li class="c-sage"><a href="#cocuklar">Çocukların Gizliliği</a></li>
+        <li class="c-amber"><a href="#barindirma">Bu Sayfanın Barındırılması</a></li>
+        <li class="c-green"><a href="#kvkk">KVKK Kapsamında Aydınlatma</a></li>
+        <li class="c-gold"><a href="#guncellemeler">Politika Güncellemeleri</a></li>
+        <li class="c-clay"><a href="#iletisim">İletişim</a></li>
       </ol>
     </nav>
 
@@ -99,213 +100,194 @@
       <section id="yayinci" class="c-green" aria-labelledby="yayinci-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 01</span>
         <h2 id="yayinci-baslik">Yayıncı ve İletişim</h2>
-        <p>Homepapers, <strong>SEU Studios</strong> geliştirici/yayıncı adıyla yayımlanan bir Android uygulamasıdır. SEU Studios, uygulamayı geliştiren ve yayımlayan bağımsız geliştiricinin (Madebyseu) kullandığı stüdyo adıdır; tescilli bir şirket veya ayrı bir tüzel kişilik değildir.</p>
+        <p>Homepapers, <strong>SEU Studios</strong> adıyla yayımlanan bir Android uygulamasıdır. SEU Studios, uygulamayı geliştiren ve yayımlayan bağımsız geliştiricinin (Madebyseu) kullandığı stüdyo adıdır; tescilli bir şirket veya ayrı bir tüzel kişilik değildir.</p>
         <p>Bu politika veya verilerinizle ilgili sorularınız için <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine yazabilirsiniz.</p>
       </section>
 
       <section id="nasil-calisir" class="c-gold" aria-labelledby="nasil-calisir-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 02</span>
         <h2 id="nasil-calisir-baslik">Homepapers Nasıl Çalışır?</h2>
-        <p>Homepapers; eşya ve belge arşivi, çevrimdışı fatura inceleme (OCR), belge tarama, barkod ve QR etiket yönetimi, konum/oda takibi, yerel hatırlatmalar, belge içi arama, envanter ve hasar/sigorta raporlama, parola korumalı şifreli yedekleme ve isteğe bağlı otomatik yedekleme özellikleri sunan kişisel bir arşiv uygulamasıdır.</p>
+        <p>Homepapers; eşyalarınızı, belgelerinizi, garantilerinizi ve hatırlatmalarınızı telefonunuzda tutan kişisel bir arşiv uygulamasıdır.</p>
         <ul>
-          <li>Homepapers hesabı yoktur. Google hesabıyla giriş yalnızca aile paylaşımında Google Drive kullanılırsa, Drive erişimi için istenir.</li>
-          <li>SEU Studios'un işlettiği, kullanıcı belgelerini veya arşiv kayıtlarını saklayan bir bulut sistemi ya da merkezi sunucu yoktur.</li>
-          <li>Uygulama ücretsizdir. Reklam, uygulama içi satın alma, kullanım istatistiği veya otomatik çökme raporlama SDK'sı yer almaz (2.6.0 ve önceki sürümler için bkz. <a href="#istatistik">Kullanım İstatistikleri</a>).</li>
-          <li><code>INTERNET</code> ve <code>ACCESS_NETWORK_STATE</code> izinleri yalnızca isteğe bağlı aile paylaşımı içindir; aile kurulmadıkça uygulama kendisi ağ bağlantısı kurmaz. Aile paylaşımında bağlantı, bağlı olduğunuz Wi-Fi'deki aile telefonlarına (özel ağ adresleri) ve Drive kullanılıyorsa Google oturum açma hizmetine ve Google Drive'a gider. Arşiv içerikleri oraya uçtan uca şifreli gider; hiçbir Homepapers sunucusuna gönderilmez.</li>
+          <li>Homepapers hesabı yoktur. Google hesabıyla giriş, yalnızca aile paylaşımında Google Drive kullanırsanız istenir.</li>
+          <li>SEU Studios'un kayıtlarınızı saklayan bir sunucusu veya bulut sistemi yoktur. Kayıtlarınızı biz göremeyiz.</li>
+          <li>Uygulama ücretsizdir. Reklam, uygulama içi satın alma, kullanım istatistiği veya otomatik çökme raporlama yoktur (2.6.0 ve önceki sürümler için bkz. <a href="#istatistik">Eski Sürümlerdeki İstatistikler</a>).</li>
+          <li>Uygulama interneti ve Wi-Fi'yi yalnızca isteğe bağlı <a href="#aile">aile paylaşımı</a> için kullanır. Aile kurmadıysanız veya bir aileye katılmadıysanız uygulama kendisi hiçbir yere bağlanmaz.</li>
         </ul>
-        <p>Girdiğiniz bilgiler ve eklediğiniz dosyalar cihazınızda uygulamaya ayrılmış alanda tutulur. Bununla birlikte Google Play Hizmetleri üzerinden çalışan belge tarama, paketli ML Kit bileşenleri, sizin seçtiğiniz dosya sağlayıcıları veya belge açmak için kullandığınız harici uygulamaların kendi çalışma ve ağ davranışları aşağıdaki ilgili bölümlerde ayrıntılı olarak açıklanmıştır.</p>
+        <p>Belge tarama ve güncelleme denetimi gibi birkaç iş, telefonunuzdaki Google Play Hizmetleri tarafından yapılır. Bunların ne gönderebileceği aşağıda ayrıca anlatılır.</p>
       </section>
 
       <section id="veri-turleri" class="c-clay" aria-labelledby="veri-turleri-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 03</span>
         <h2 id="veri-turleri-baslik">İşlenen Veri Türleri</h2>
-        <p>Homepapers, yalnızca sizin eklediğiniz veya cihazınızda yönettiğiniz kayıtları işler:</p>
-        <h3>Eşya ve konum kayıtları</h3>
+        <p>Homepapers, sizin eklediğiniz kayıtları işler:</p>
         <ul>
-          <li>Eşya adı, kategori, marka, model, ürün barkodu ve eşya kartına sizin eklediğiniz/faturadan aktardığınız seri numarası veya IMEI bilgisi (cihazınızın donanım IMEI'si okunmaz)</li>
-          <li>Alan, oda ve saklama kutusu konum hiyerarşisi ile QR etiket tanımlayıcıları</li>
-          <li>Eşya kapak fotoğrafı ve küçük önizleme görseli</li>
-          <li>Satın alma ve garanti tarihleri, fiyat, para birimi, servis kayıtları ve notlarınız</li>
+          <li><strong>Eşyalar:</strong> ad, kategori, marka, model, barkod, seri numarası, fotoğraf, satın alma ve garanti tarihleri, fiyat, servis kayıtları ve notlarınız. Seri numarası alanına IMEI yazabilirsiniz; uygulama telefonunuzun kendi IMEI numarasını okumaz.</li>
+          <li><strong>Yerler:</strong> ev, oda ve kutu bilgileri ile QR etiketleri.</li>
+          <li><strong>Belgeler:</strong> eklediğiniz PDF ve fotoğraflar, taramalar, başlık, kategori, isteğe bağlı geçerlilik sonu tarihi (pasaport, poliçe, ehliyet gibi) ve dosyanın adı, türü, boyutu ve bozulup bozulmadığını anlamaya yarayan denetim bilgisi.</li>
+          <li><strong>Belgelerin içindeki yazı:</strong> belge içinde arama yapabilmeniz için telefonda okunur ve bir bölümü saklanır.</li>
+          <li><strong>Hatırlatmalar:</strong> başlık, tür, tarih, saat, tekrar, not ve bağlı olduğu eşya veya belge.</li>
+          <li><strong>Ayarlarınız:</strong> kategori ve etiketler, uygulama kilidi, dil, renk ve tema, widget görünümü, yedekleme zamanları, otomatik yedek klasörü ve şifreli saklanan yedek parolanız.</li>
         </ul>
-        <h3>Belgeler</h3>
-        <ul>
-          <li>Belge başlığı, kategorisi ve isteğe bağlı geçerlilik sonu tarihi (pasaport, poliçe, ehliyet gibi)</li>
-          <li>Dosya adı, dosya türü (MIME türü), dosya boyutu ve dosya bütünlük özeti (<code>SHA-256</code>)</li>
-          <li>Seçtiğiniz PDF ve fotoğraf dosyaları, belge taramaları ile isteğe bağlı eşya bağlantıları</li>
-        </ul>
-        <h3>Hatırlatmalar</h3>
-        <ul>
-          <li>Hatırlatma başlığı, türü, tarihi, saati, tekrarlama bilgisi, notu, tamamlanma durumu ve isteğe bağlı ilişkili eşya veya belge</li>
-        </ul>
-        <h3>Belge metni</h3>
-        <ul>
-          <li>Belge içi arama için kayıtlı PDF ve görsel belgelerden cihazda çıkarılan yazı (normalleştirilmiş metnin ilk 4000 karakteri)</li>
-        </ul>
-        <h3>Düzenleme ve yerel tercihler</h3>
-        <ul>
-          <li>Oluşturduğunuz kategoriler ve etiketler</li>
-          <li>Uygulama kilidi ayarı, uygulama dili, tasarım/tema tercihi, CSV ayırıcı tercihi, ana ekran widget görünüm tercihleri, son yedekleme/geri yükleme zaman damgaları ve isteğe bağlı otomatik yedek ayarı (seçtiğiniz klasörün erişim izni) ve Android Keystore ile şifrelenmiş yedek parolası</li>
-        </ul>
-        <p>Bu bilgiler size arşiv, arama, konum ve QR takibi, çevrimdışı fatura inceleme, hatırlatma, raporlama ve yedekleme işlevlerini sunmak için cihazınızda işlenir; aile paylaşımını veya dışa aktarmayı siz kullanmadıkça cihazınızdan çıkmaz. Eşya formundaki ad, kategori ve marka önerileri de yalnızca uygulamadaki yerleşik listelerden ve daha önce girdiğiniz kayıtlardan cihazda üretilir.</p>
+        <p>Bu bilgiler uygulamanın size arşiv, arama, hatırlatma, rapor ve yedek sunabilmesi için telefonunuzda işlenir. Aile paylaşımını, yedeği, paylaşmayı veya dışa aktarmayı siz kullanmadıkça telefonunuzdan çıkmaz. Eşya eklerken çıkan ad, kategori ve marka önerileri de telefonda üretilir.</p>
       </section>
 
       <section id="cihazda-saklama" class="c-sage" aria-labelledby="cihazda-saklama-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 04</span>
-        <h2 id="cihazda-saklama-baslik">Verilerin Cihazda Saklanması ve Şifreleme</h2>
-        <p>Homepapers verileri cihazınızda, uygulama katmanında şifreleyerek saklar (aile paylaşımını açarsanız şifreli bir kopya aile telefonlarında ve isteğe bağlı olarak kurucunun Google Drive'ında da durur):</p>
+        <h2 id="cihazda-saklama-baslik">Verilerin Telefonda Saklanması</h2>
+        <p>Kayıtlarınız, belgeleriniz ve fotoğraflarınız uygulamanın kendi alanında şifreli saklanır. Şifreleme her zaman açıktır; uygulama kilidini kullanmasanız da çalışır.</p>
         <ul>
-          <li><strong>Şifreli yerel veritabanı:</strong> Eşya, belge üstverisi, belge içi arama metni, garanti, servis kaydı, konum, hatırlatma, kategori ve etiket kayıtları uygulamanın özel alanında <strong>SQLCipher (AES-256)</strong> ile şifrelenen veritabanında tutulur.</li>
-          <li><strong>Şifreli dosya kasası:</strong> Uygulamaya eklenen belge kopyaları (<code>files/documents</code>) ve eşya kapak görselleri (<code>item_covers</code>, <code>item_thumbnails</code>) parça doğrulamalı <strong>CPARDOC1 (AES-256-GCM)</strong> biçiminde şifrelenerek saklanır.</li>
-          <li><strong>Anahtar yönetimi:</strong> Kasa anahtar kökü (<code>VMK</code>), Android Keystore (<code>AES/GCM/NoPadding</code>) donanım/sistem anahtarıyla sarılır ve otomatik bulut yedeği dışında tutulan özel uygulama alanında (<code>noBackupFilesDir</code>) saklanır.</li>
-          <li><strong>Uygulama içi görüntüleyici:</strong> PDF ve görsel belgeler uygulamanın kendi görüntüleyicisinde, harici bir uygulamaya geçici kopya verilmeden açılabilir.</li>
-          <li><strong>Geçici dosyalar ve okuma kopyaları:</strong> Kamerayla çekim, belge tarama, içe aktarma veya belgeyi harici bir görüntüleyici uygulamada açma sırasında önbellekte kısa süreli geçici dosyalar oluşabilir. Harici görüntüleme için oluşturulan geçici okuma kopyaları, Uygulama Kilidi kapalı olsa da uygulamadan her çıkışınızda, her uygulama açılışında ve depolama temizliğinde kaldırılır; yeni açılışlarda 15 dakikadan eski kopyalar ayrıca ayıklanır. Kamera çekimleri ve taranan sayfalar belge olarak kaydedildiğinde, kaydedilmezlerse en geç bir gün sonra uygulama açılışında silinir.</li>
+          <li>Şifreyi açan anahtar telefonunuzun kendi güvenli alanıyla korunur ve telefonunuzdan çıkmaz.</li>
+          <li>Belgeleri uygulamanın kendi görüntüleyicisinde açabilirsiniz; bunun için başka uygulamaya kopya verilmez.</li>
+          <li>Kamera, tarama veya bir belgeyi başka uygulamada açma sırasında kısa süreli geçici dosyalar oluşabilir. Başka uygulamada açmak için hazırlanan kopyalar uygulamadan her çıkışınızda ve her açılışta silinir. Kaydedilmeyen çekimler ve taramalar en geç bir gün sonra, uygulama açılınca silinir.</li>
         </ul>
-        <p class="note">Veritabanı ve dosya şifrelemesi, Uygulama Kilidi ayarından bağımsız olarak cihazınızda her zaman etkindir.</p>
+        <p>Aile paylaşımını açarsanız kayıtların bir kopyası aile telefonlarında ve isteğe bağlı olarak kurucunun Google Drive'ında da durur.</p>
       </section>
 
       <section id="ml-kit" class="c-amber" aria-labelledby="ml-kit-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 05</span>
-        <h2 id="ml-kit-baslik">Kamera, Belge Tarama, OCR ve Google ML Kit</h2>
-        <h3>Kamera izni, barkod ve QR okuyucular (Paketli / Bundled SDK)</h3>
-        <p>Homepapers; ürün barkodu ve seri numarası okuyucu, QR kod tarayıcı ve kamerayla fotoğraf çekme işlemleri için Android kamera iznini (<code>CAMERA</code>) yalnızca ilgili özellik açıldığında ister. İzin vermezseniz galeriden/dosya seçiciden görsel veya PDF seçebilir ya da bilgileri elle girebilirsiniz.</p>
-        <p>Barkod ve QR okuyucular kamera karelerini <strong>CameraX (<code>1.7.0</code>)</strong>, uygulamayla paketlenmiş <strong>Google ML Kit Barcode Scanning (<code>17.3.0</code>)</strong> ve yerel <strong>ZXing Core (<code>3.5.4</code>)</strong> ile cihaz belleğinde anlık olarak işler; kareleri diske kaydetmez ve harici ürün veritabanlarına internet sorgusu göndermez. Ürün barkodu okuyucusunda yalnızca yerel CameraX manuel yakınlaştırma düğmesi kullanılır; ML Kit'in <strong>otomatik yakınlaştırma (auto zoom)</strong> özelliği uygulamada etkin değildir. Sistem kamerasıyla çekilen belge veya kapak fotoğrafı yalnızca onaylayıp kaydettiğinizde şifreli arşive kopyalanır; vazgeçilen çekimler silinir.</p>
-        <h3>Çevrimdışı fatura inceleme ve OCR (Paketli / Bundled SDK)</h3>
-        <p>"Faturadan Bilgi Al" özelliği PDF dosyalarındaki mevcut metin katmanını yerel <strong>PDFBox-Android (<code>2.0.27.0</code>)</strong> ile, görsel veya taranmış sayfaları ise uygulamayla birlikte paketlenmiş (bundled) <strong>Google ML Kit Text Recognition (<code>16.0.1</code>)</strong> modeliyle kendi uygulama süreci içinde cihazda okur. Çıkarılan satıcı, tutar, garanti veya ürün bilgileri yalnızca cihaz içinde forma aktarılır ve hiçbir sunucuya gönderilmez.</p>
-        <p>Faturada e-Arşiv veya e-Fatura karekodu varsa, karekod aynı paketli <strong>ML Kit Barcode Scanning</strong> modeliyle cihazda okunur; içindeki fatura numarası, tarih, tutar ve vergi bilgileri yalnızca forma aktarılır.</p>
-        <p><strong>Belge içi arama:</strong> Kayıtlı belgelerin yazısı aynı yerel bileşenlerle (PDFBox ve paketli ML Kit Text Recognition) arka planda, cihazda okunur. Normalleştirilmiş metnin ilk 4000 karakteri şifreli veritabanında saklanır ve şifreli <code>.cepyedek</code> yedeğine dahil edilir; hiçbir yere gönderilmez. Belge silindiğinde metni de silinir.</p>
-        <h3>Belge tarama (Google Play Hizmetleri / Thin SDK)</h3>
-        <p>"Belge tara" seçeneği cihazınızdaki Google Play Hizmetleri (<code>GmsCore</code>) sürecinde çalışan ince (thin) <strong>Google ML Kit Document Scanner (<code>play-services-mlkit-document-scanner:16.0.0</code>)</strong> bileşenini kullanır; taranan JPEG sayfalar cihaz üzerinde yerel PDF'e dönüştürülür. Google Play Hizmetleri ilk kullanımda veya güncelleme gerektiğinde tarayıcı modüllerini kendi altyapısı üzerinden indirebilir. Google'ın resmî açıklamasına göre belge görüntüleri ve çıktılar cihazda işlenir ve Google sunucularına gönderilmez; ancak <code>GmsCore</code> kapalı kaynaklı bir sistem bileşeni olduğundan çalışma zamanındaki iç ağ ve modül davranışı Homepapers kaynak kodundan bağımsız olarak kesin biçimde doğrulanamaz.</p>
-        <h3>Veri toplama, tanılama, paylaşım ve aktarım güvenliği ayrımı</h3>
+        <h2 id="ml-kit-baslik">Kamera, Belge Tarama ve Yazı Okuma</h2>
+        <h3>Kamera, barkod ve QR kod</h3>
+        <p>Uygulama kamera iznini yalnızca fotoğraf çekmek veya kod okutmak istediğinizde sorar. İzin vermezseniz fotoğraf veya PDF seçebilir ya da bilgileri elle girebilirsiniz. Barkod ve QR kodlar telefonda okunur; bunun için kamera görüntüsü kaydedilmez ve internette ürün araması yapılmaz.</p>
+        <h3>Fatura ve belge okuma</h3>
+        <p>Faturadaki bilgiler, e-Arşiv ve e-Fatura karekodları ve belgelerin içindeki yazı, uygulamanın içinde gelen okuma bileşenleriyle telefonunuzda okunur. Bu bileşenler Google'ın ML Kit ürününden gelir; bu uygulamada Google'a veri gönderme kanalları kapalıdır. Okunan yazı hiçbir sunucuya gönderilmez. Arama için saklanan yazı şifreli tutulur, yedeğinize dahil edilir ve belge silinince silinir.</p>
+        <h3>Belge tarama</h3>
+        <p>"Belge tara" seçeneği Google'ın telefonunuzdaki Google Play Hizmetleri içinde çalışan tarayıcısını açar. Google'ın açıklamasına göre taranan görüntüler telefonda işlenir ve Google sunucularına gönderilmez. Bu tarayıcı Google'a aittir; nasıl çalıştığını biz denetleyemeyiz.</p>
+        <p>Google, tarayıcının çalışmasını izlemek için şu teknik bilgileri toplayabilir:</p>
         <ul>
-          <li><strong>Veri toplama ve kapsam sınırı:</strong> Homepapers ağa yalnızca aile paylaşımı için (bağlı olduğunuz Wi-Fi'deki aile telefonlarına, istenirse Google Drive'a) bağlanır. SEU Studios kullanıcı içeriklerini (eşya kayıtları, belgeler, fotoğraflar, fatura metinleri, notlar) toplamaz ve bunlara erişemez.</li>
-          <li><strong>ML Kit teknik tanılama ve performans metrikleri:</strong> Paketli ML Kit modellerinin tanılama kanalı (<code>transport-backend-cct</code>) uygulamada kapalıdır; bu modeller hiçbir şey göndermez. Google'ın resmî <em>ML Kit Android Veri Açıklaması</em> uyarınca Google Play Hizmetleri belge tarayıcısı hata teşhisi ve performans izleme amacıyla şu teknik kategorileri üretebilir veya toplayabilir: cihaz bilgileri (üretici, model, İS sürümü, derleme, kullanılabilir ML donanım hızlandırıcıları), uygulama bilgileri (<code>com.seustudios.ceparsiv</code> ve sürüm), performans ölçümleri (gecikme vb.), API yapılandırması (görüntü biçimi/çözünürlüğü gibi), girdi/çıktı boyutları (içeriğin kendisi değil), özellik sürümü, olay türleri ve hata kodları. Uygulamada ML Kit otomatik yakınlaştırması etkin olmadığından buna özgü oturum veya barkod konum telemetrisi kullanılmaz.</li>
-          <li><strong>Tanımlayıcı ayrımı:</strong> Google'ın resmî veri açıklamasına göre <strong>paketli (bundled)</strong> özelliklerde (OCR ve Barkod/QR) kullanıcıyı veya fiziksel cihazı tekil olarak tanımlamayı amaçlamayan <strong>kurulum başına tanımlayıcı (<code>per-installation identifier</code>)</strong>; Google Play Hizmetleri üzerinden çalışan <strong>thin</strong> özellikte (Belge Tarayıcı) ise buna ek olarak tanılama ve kullanım analizi amaçlı <strong>cihaz tanımlayıcısı (<code>device identifier</code>)</strong> toplanabilir. Paketli ML Kit bileşenleri Homepapers'ın süreci içinde çalışır; tanılama kanalları kapalı olduğu için bu bileşenler hiçbir şey göndermez.</li>
-          <li><strong>Veri paylaşımı:</strong> Google'ın resmî ML Kit veri açıklamasına göre ML Kit SDK'larının topladığı bu teknik veriler <strong>üçüncü taraflara aktarılmaz (paylaşılmaz)</strong>. Homepapers de kullanıcı verilerini üçüncü taraflarla paylaşmaz.</li>
-          <li><strong>Aktarım güvenliği:</strong> Google'ın resmî ML Kit veri açıklamasına göre iletilen teknik veriler aktarım sırasında <strong>HTTPS</strong> ile şifrelenir.</li>
+          <li>telefonun markası, modeli ve Android sürümü ile Homepapers'ın sürümü,</li>
+          <li>tarayıcının hızı, kullanılan ayarlar, görüntünün boyutu (içeriği değil) ve hata kodları,</li>
+          <li>cihazı veya kurulumu tanımlayan bir kimlik numarası.</li>
         </ul>
-        <p>Google Play Veri Güvenliği (Data Safety) formundaki tanılama, performans ve tanımlayıcı bildirimleri bu Google ML Kit / Play Hizmetleri katmanını ve aşağıda anlatılan Google Play güncelleme denetimini yansıtır; 2.6.0 ve önceki sürümler kullanımdayken formda eski kullanım istatistikleri de yer alabilir. Resmî Google belgelerini buradan inceleyebilirsiniz:</p>
-        <ul>
-          <li><a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener noreferrer">ML Kit Android veri açıklaması</a></li>
-          <li><a href="https://developers.google.com/ml-kit/vision/doc-scanner/android" rel="noopener noreferrer">ML Kit Document Scanner (Android)</a></li>
-          <li><a href="https://developers.google.com/ml-kit/terms" rel="noopener noreferrer">ML Kit Koşulları ve Gizlilik</a></li>
-        </ul>
-        <p>Belge tarama, OCR veya kamera tabanlı okuyucuları kullanmak isteğe bağlıdır; belgelerinizi doğrudan dosya/fotoğraf seçiciyle ekleyip kayıtları elle girebilirsiniz.</p>
+        <p>Google'ın açıklamasına göre bu bilgiler şifreli aktarılır ve üçüncü taraflarla paylaşılmaz. Google Play sayfamızdaki Veri Güvenliği bölümünde görünen teşhis, performans ve cihaz kimliği satırları buradan ve <a href="#destek">güncelleme denetiminden</a> gelir. Belge taramayı kullanmak istemezseniz belgeyi dosya veya fotoğraf olarak ekleyebilirsiniz.</p>
+        <p>Google'ın kendi açıklamaları: <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener noreferrer">ML Kit veri açıklaması</a>, <a href="https://developers.google.com/ml-kit/vision/doc-scanner/android" rel="noopener noreferrer">belge tarayıcı</a>, <a href="https://developers.google.com/ml-kit/terms" rel="noopener noreferrer">ML Kit koşulları ve gizlilik</a>.</p>
       </section>
 
-      <section id="istatistik" class="c-gold" aria-labelledby="istatistik-baslik">
+      <section id="istatistik" class="c-green" aria-labelledby="istatistik-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 06</span>
-        <h2 id="istatistik-baslik">Kullanım İstatistikleri (2.6.0 ve Önceki Sürümler)</h2>
-        <p><strong>Güncel sürümde kullanım istatistiği yoktur.</strong> Google Analytics, 2.6.0'dan sonraki sürümde uygulamadan tamamen kaldırıldı; yeni sürüm istatistik toplamaz ve göndermez.</p>
-        <p>2.2.0 ile 2.6.0 arasındaki sürümlerde Google Analytics for Firebase vardı. 2.5.1 ve 2.6.0'da yalnızca izin verdiyseniz, 2.2.0 ile 2.5.0 arasında siz kapatana kadar çalışıyordu. Bu sürümlerden birini kullanıyorsanız istatistikleri Ayarlar &gt; Gizlilik bölümünden kapatabilir veya uygulamayı güncelleyebilirsiniz.</p>
-        <ul>
-          <li><strong>O sürümlerin gönderdiği veriler:</strong> açılan ekranların sabit adları, oturum sayısı ve süresi, uygulama sürümü, cihaz modeli, Android sürümü, uygulama dili, Premium satın alma olayları (ürün ve fiyat), maskelenmiş IP adresinden çıkarılan yaklaşık ülke veya şehir ve rastgele bir uygulama örneği kimliği. Arşiv içerikleri, adınız, e-postanız ve reklam kimliğiniz bu verilere girmedi.</li>
-          <li><strong>Nerede ve ne kadar:</strong> Veriler SEU Studios adına Google LLC tarafından işlenir ve Türkiye dışındaki sunucularda saklanabilir. Kullanıcı ve olay düzeyindeki veriler 2 ay saklanır; kişiyi göstermeyen toplu raporlar daha uzun kalabilir.</li>
-          <li><strong>Silme:</strong> Bu veriler adınıza veya e-postanıza bağlı olmadığı için hangi kaydın size ait olduğunu bulamayız; saklama süresi dolunca silinirler.</li>
-        </ul>
+        <h2 id="istatistik-baslik">Eski Sürümlerdeki İstatistikler</h2>
+        <p><strong>Homepapers kullanım istatistiği toplamaz.</strong></p>
+        <p>2.2.0 ile 2.6.0 arasındaki eski sürümlerde Google Analytics vardı. 2.5.1 ve 2.6.0'da yalnızca izin verdiyseniz, daha öncekilerde siz kapatana kadar çalışıyordu. Açılan ekranların adları, kullanım süresi, uygulama sürümü ve dili, telefon modeli, Android sürümü, yaklaşık ülke veya şehir, Premium satın alma bilgisi (ürün ve fiyat) ve rastgele bir kurulum kimliği Google'a gidiyordu. Kayıtlarınızın içeriği, adınız ve e-postanız gitmiyordu.</p>
+        <p>Bu verileri 24 Aralık 2026'da silinmeye aldık; Google LLC'nin Türkiye dışında da olabilen sunucularından 28 Ocak 2027'de tamamen silinmeleri planlandı. Eski bir sürüm kullanıyorsanız uygulamayı güncellemeniz yeterlidir.</p>
       </section>
 
-      <section id="ucuncu-taraf" class="c-green" aria-labelledby="ucuncu-taraf-baslik">
+      <section id="ucuncu-taraf" class="c-gold" aria-labelledby="ucuncu-taraf-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 07</span>
-        <h2 id="ucuncu-taraf-baslik">Üçüncü Taraf Uygulamalar ve Dosya Seçimi</h2>
-        <p>Belge, fotoğraf veya CSV tablosu eklerken Android sistem fotoğraf/dosya seçicisini kullanırsınız. Homepapers yalnızca sizin seçtiğiniz dosyayı okur, diğer dosyalarınızı taramaz ve kaynak dosyayı şifreli kasaya kopyaladıktan sonra olası kalıcı URI okuma izinlerini serbest bırakır. Kaynak dosya seçtiğiniz konumda kalır.</p>
-        <p>Başka bir uygulamadan <strong>Paylaş &gt; Homepapers</strong> ile PDF veya fotoğraf gönderdiğinizde Homepapers yalnızca paylaşılan dosyayı okur ve belge ekleme ekranında açar; dosya siz kaydedene kadar arşive eklenmez. Uygulama Kilidi açıksa dosya, kimlik doğrulamasından sonra gösterilir.</p>
-        <p>Bir belgeyi harici görüntüleyicide açtığınızda ya da PDF/CSV raporu veya QR etiketi paylaştığınızda dosya, <code>FileProvider</code> üzerinden yalnızca seçtiğiniz hedef uygulamaya geçici okuma izniyle aktarılır.</p>
-        <p><strong>Homepapers Premium (2.6.0 ve önceki sürümler):</strong> Güncel sürüm tamamen ücretsizdir ve uygulama içi satın alma içermez. Eski sürümlerde satın alma Google Play üzerinden yapılıyordu; ödemeyi Google Play aldı ve kendi koşullarına göre işler. Homepapers kart bilginizi görmez; Google Play, geliştirici olarak SEU Studios'a sipariş özetlerini (ürün, tutar, tarih, ülke gibi) gösterir. Süren bir aboneliğiniz varsa Google Play &gt; Ödemeler ve abonelikler bölümünden görebilir ve iptal edebilirsiniz.</p>
-        <p><strong>Aile paylaşımı (aynı Wi-Fi'de, uzakta isteğe bağlı Google Drive ile):</strong> Aile paylaşımı, bir aile kurana veya bir aileye katılana kadar kapalıdır; kullanılmazsa uygulama ne aynı Wi-Fi'deki telefonlara ne Google Drive'a bağlanır. Aile kurmadan veya katılmadan önce uygulama, bütün arşivinizin (kimlik ve fatura taramaları dahil) ailedeki herkese gideceğini, her üyenin kayıtları değiştirebileceğini ve silebileceğini, çıkarılan kişide o ana kadarki kopyaların kalacağını söyler ve onayınızı ister; kayıt başına paylaşmama seçeneği yoktur. Bir eşitlemede çok sayıda kayıt silinecekse siz karar verene kadar cihazınızdan silinmez. Aile Google hesabı olmadan kurulur ve aynı Wi-Fi'ye bağlı telefonlar arasında eşitlenir: uygulama yalnızca açıkken ve yalnızca özel ağ adreslerindeki telefonlarla konuşur, ağda aileyi tanıtmayan, ama Homepapers kullanıldığını belli edebilen bir adla görünür, telefonlar birbirini kurucunun imzaladığı aile listesindeki anahtarlarla doğrular ve tanımadığı telefonla bağlantıyı kapatır. Yanınızdaki kişi için gösterilen davet QR kodu kurucunun telefonunun bağlı olduğu Wi-Fi'deki adresini, anahtar parmak izini ve tek kullanımlık bir davet sırrını taşır; 15 dakika geçerlidir ve kurucu ekranda gördüğü telefonu onaylamadan kimse aileye girmez. Google Drive, uzaktakiler için isteğe bağlıdır. Kurucu açarsa Google hesabınızla giriş yaparsınız; Homepapers Google'dan yalnızca kendi oluşturduğu veya sizin Google'ın dosya seçicisinde seçtiğiniz dosyalara erişim ister (<code>drive.file</code>) ve Drive'ınızdaki başka hiçbir şeyi göremez. Seçtiğiniz Google hesabı cihazda hatırlanır. Drive kullanılıyorsa kayıtlar kurucunun Google Drive'ındaki bir klasörde durur; Homepapers bu klasörü kurucunun girdiği Google adresleriyle paylaşır ve üyeler orada birbirlerinin Google hesaplarını görebilir; Drive daveti 3 gün geçerlidir. Wi-Fi'den ve Drive'dan giden kayıtlar (eşyalar, belgeler, kapak fotoğrafları, garantiler, servis kayıtları, hatırlatmalar, etiketler, konumlar ve önemli işaretleri), üyelerin seçtiği adlar ve telefonların açık anahtarları gönderilmeden önce telefonda ailenin anahtarıyla şifrelenir (<code>AES-256-GCM</code>) ve yazan üye tarafından imzalanır (<code>Ed25519</code>); Google dosyaların içeriğini okuyamaz; klasör ve dosya adlarını, boyutlarını, zamanlarını ve klasörün paylaşıldığı Google adreslerini görür. Yeni klasörlerin adı "Homepapers"tır; 2.6.0 ve önceki sürümlerde açılan klasörün adında aile adı da bulunur. SEU Studios'un sunucusu yoktur ve bu verilerin hiçbirini görmez. Aile anahtarı her telefonda Android Keystore anahtarıyla şifreli saklanır ve davetle gönderilmez; kurucu onayladıktan sonra yalnızca o telefon için şifrelenip verilir. Drive kullanılıyorsa uygulama Google'ın oturum açma hizmetine ve Google Drive'a HTTPS ile, uygulama açılınca, öne gelince veya bir değişiklikten sonra bağlanır; Drive'da belge ve fotoğraflar, mobil veriye izin vermedikçe Wi-Fi bekler. Aileden ayrılmak, aileden çıkarılmak veya tam sıfırlama eşitlemeyi durdurur ve cihazdaki aile bilgisini siler; kayıtlarınız cihazda kalır. Ayrılan telefon, kurucunun onu listeden çıkarabilmesi için son bir imzalı not bırakır; bir üye çıkınca aile anahtarı değişir ve Drive paylaşımını uygulama kaldırır. Drive'daki dosyalar, kurucu klasörü uygulamadaki "Google Drive'daki aile klasörünü sil" ile veya Google Drive'da silene kadar orada kalır. Uygulamanın Google hesabınızdaki iznini Google Hesabı &gt; Üçüncü taraf bağlantıları bölümünden tamamen kaldırabilirsiniz. Google hesabınız ve Google Drive için <a href="https://policies.google.com/privacy" rel="noopener">Google'ın gizlilik politikası</a> geçerlidir.</p>
+        <h2 id="ucuncu-taraf-baslik">Dosya Seçme, Paylaşma ve Başka Uygulamalar</h2>
+        <ul>
+          <li><strong>Dosya eklerken:</strong> Homepapers yalnızca sizin seçtiğiniz dosyayı okur ve şifreli bir kopyasını saklar; diğer dosyalarınızı taramaz. Özgün dosya yerinde kalır.</li>
+          <li><strong>Başka uygulamadan paylaşırken:</strong> Paylaş &gt; Homepapers ile gönderdiğiniz dosya, siz kaydedene kadar arşive eklenmez. Uygulama kilidi açıksa önce kilidi açmanız istenir.</li>
+          <li><strong>Homepapers'tan paylaşırken:</strong> bir belgeyi başka uygulamada açtığınızda veya bir raporu paylaştığınızda dosya yalnızca seçtiğiniz uygulamaya verilir. O uygulamanın dosyayla ne yaptığı kendi gizlilik politikasına bağlıdır.</li>
+        </ul>
+        <p><strong>Homepapers Premium (2.6.0 ve önceki sürümler):</strong> Güncel sürüm tamamen ücretsizdir ve uygulama içi satın alma içermez. Eski sürümlerde ödemeyi Google Play aldı ve kendi koşullarına göre işler. Homepapers kart bilginizi görmez; Google Play, geliştirici olarak SEU Studios'a sipariş özetlerini (ürün, tutar, tarih, ülke gibi) gösterir. Süren bir aboneliğiniz varsa Google Play &gt; Ödemeler ve abonelikler bölümünden görebilir ve iptal edebilirsiniz.</p>
         <p><strong>Başkalarına ait bilgiler:</strong> Homepapers'a başka birine ait belge veya bilgi (örneğin bir yakınınızın kimliği, kiracı sözleşmesi) ekliyorsanız bunu o kişinin izniyle yapmanız gerekir; aile paylaşımı açıksa bu kayıtlar da aileye gider. Aynı evde yaşamayan kişilerle paylaşım, kişisel verilerin korunması mevzuatındaki ev içi kullanım istisnasının dışında kalabilir.</p>
-        <p>Seçtiğiniz bulut depolama sağlayıcıları ve harici görüntüleyici/paylaşım uygulamaları SEU Studios tarafından işletilmez; bu uygulamaların açılan veya kaydedilen kopyaları nasıl işlediği kendi gizlilik politikalarına ve ayarlarına tabidir.</p>
       </section>
 
-      <section id="bildirim-biyometri" class="c-gold" aria-labelledby="bildirim-biyometri-baslik">
+      <section id="aile" class="c-clay" aria-labelledby="aile-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 08</span>
-        <h2 id="bildirim-biyometri-baslik">Bildirimler, Biyometri ve Ana Ekran Widget'ı</h2>
-        <h3>Hatırlatma bildirimleri</h3>
-        <p>Hatırlatmalar cihazın yerel <code>AlarmManager</code> ve bildirim sistemiyle gösterilir; uzak push bildirim servisi kullanılmaz. Bildirim izni vermemeniz hatırlatmaların kaydedilmesini engellemez; bu durumda hatırlatmalar yalnızca uygulama içinde görünür. Homepapers tam zamanlı alarm izni istemez; hatırlatmalar sistemin pil dostu alarmıyla gösterilir ve birkaç dakika sapabilir. Telefon kapalıyken zamanı geçen hatırlatmalar bir sonraki açılışta tek bir özet bildirimiyle bildirilir. Garanti için seçtiğiniz süre öncesine ek olarak isteğe bağlı 7 gün önce ve bitiş günü hatırlatmaları da yalnızca cihazda kurulur. Bildirimler <code>VISIBILITY_PRIVATE</code> olarak oluşturulur; Uygulama Kilidi etkin olduğunda kilit ekranında ayrıntılar yerine yalnızca genel bir uyarı metni (<em>"Homepapers Hatırlatma"</em>) gösterilir.</p>
-        <h3>Biyometrik doğrulama ve ekran koruması</h3>
-        <p>Uygulama Kilidi açıldığında kimlik doğrulama işletim sisteminin yerel <code>BiometricPrompt</code> ve ekran kilidi arayüzüyle yapılır; Homepapers parmak izi, yüz veya diğer biyometrik verilerinize erişmez. Uygulama Kilidi etkin olduğunda uygulama ve widget yapılandırma pencerelerinde ekran görüntüsü alma ve Son Uygulamalar önizlemesi (<code>FLAG_SECURE</code>) her zaman engellenir. Uygulama Kilidi kapalıyken bu koruma <strong>Ayarlar &gt; Gizlilik ve güvenlik &gt; Ekran görüntüsü koruması</strong> ile ayrıca açılabilir.</p>
-        <h3>Ana ekran widget'ı ve kısayollar</h3>
-        <p>İsteğe bağlı ana ekran widget'ı yalnızca cihazınızdaki yerel verileri okur. Uygulama Kilidi etkinse widget varsayılan olarak eşya ve hatırlatma başlıklarını gizleyip yalnızca toplam özet sayıları gösterir; widget ayarlarından başlıkları her zaman gizleme veya gösterme tercihini değiştirebilirsiniz. Widget yapılandırma ekranı ile widget/uygulama simgesi kısayolları Uygulama Kilidi doğrulamasını atlamaz.</p>
+        <h2 id="aile-baslik">Aile Paylaşımı</h2>
+        <p>Aile paylaşımı isteğe bağlıdır ve siz bir aile kurana veya bir aileye katılana kadar kapalıdır.</p>
+        <h3>Ne gider, kim görür?</h3>
+        <ul>
+          <li>Bütün arşiviniz aileye gider: eşyalar, belgeler (kimlik ve fatura taramaları dahil), fotoğraflar, garantiler, servis kayıtları, hatırlatmalar, etiketler, yerler ve önemli işaretleri. Tek tek kayıt seçilemez.</li>
+          <li>Üyelerin seçtiği adlar ve telefonların birbirini tanımasını sağlayan bilgiler de gider.</li>
+          <li>Ailedeki herkes kayıtları görebilir, değiştirebilir ve silebilir. Uygulama bunu aile kurmadan veya katılmadan önce söyler ve onayınızı ister.</li>
+          <li>Bir eşitlemede çok sayıda kayıt silinecekse, siz karar verene kadar telefonunuzdan silinmez.</li>
+          <li>Ayrılan veya çıkarılan kişide o ana kadarki kopyalar kalır.</li>
+        </ul>
+        <h3>Aynı Wi-Fi'de</h3>
+        <p>Aile, Google hesabı olmadan kurulabilir. Telefonlar aynı Wi-Fi'ye bağlıyken ve uygulama açıkken doğrudan birbiriyle eşitlenir; kayıtlar şifreli gider ve telefonlar tanımadıkları telefonla bağlantı kurmaz. Aynı Wi-Fi'deki başka biri Homepapers kullanıldığını anlayabilir, ama kayıtlarınızı okuyamaz. Davet QR kodu kurucunun telefonunu bulmaya ve tanımaya yarayan bilgileri taşır, 15 dakika geçerlidir ve kurucu onaylamadan kimse aileye giremez.</p>
+        <h3>Uzakta: Google Drive (isteğe bağlı)</h3>
+        <ul>
+          <li>Kurucu Google Drive'ı açarsa Google hesabıyla giriş yapılır. Seçtiğiniz hesap telefonda hatırlanır.</li>
+          <li>Homepapers, Drive'ınızda yalnızca kendi oluşturduğu veya sizin seçtiğiniz dosyaları görebilir.</li>
+          <li>Kayıtlar kurucunun Drive'ındaki bir klasörde şifreli durur. Google dosyaların içeriğini okuyamaz; klasör ve dosya adlarını, boyutlarını, zamanlarını ve klasörün paylaşıldığı Google adreslerini görür. Yeni klasörlerin adı "Homepapers"tır; 2.6.0 ve önceki sürümlerde açılan klasörün adında aile adı da bulunur.</li>
+          <li>Klasör, kurucunun girdiği Google adresleriyle paylaşılır. Üyeler orada birbirlerinin Google hesaplarını görebilir. Drive daveti 3 gün geçerlidir.</li>
+          <li>Uygulama açılınca, öne gelince veya bir değişiklikten sonra Drive'a bağlanır. Belgeler ve fotoğraflar, mobil veriye izin vermedikçe Wi-Fi bekler.</li>
+          <li>Google hesabınız ve Google Drive için <a href="https://policies.google.com/privacy" rel="noopener">Google'ın gizlilik politikası</a> geçerlidir.</li>
+        </ul>
+        <p>Aile kayıtlarını açan anahtar aile telefonlarında durur; SEU Studios'ta yoktur, bu yüzden kayıtları biz okuyamayız.</p>
+        <h3>Ayrılma ve silme</h3>
+        <p>Aileden ayrılırsanız, çıkarılırsanız veya uygulamayı tamamen sıfırlarsanız eşitleme durur. Ayrılma ve çıkarılmada kayıtlarınız telefonunuzda kalır. Ayrılan telefon, kurucunun onu listeden çıkarabilmesi için son bir not bırakır; bir üye çıkınca Drive paylaşımını uygulama kaldırır. Drive'daki dosyalar, kurucu klasörü uygulamadaki "Google Drive'daki aile klasörünü sil" ile veya Google Drive'da silene kadar orada kalır. Uygulamanın Google hesabınızdaki iznini Google Hesabı &gt; Üçüncü taraf bağlantıları bölümünden kaldırabilirsiniz.</p>
       </section>
 
-      <section id="yedekleme" class="c-clay" aria-labelledby="yedekleme-baslik">
+      <section id="bildirim-biyometri" class="c-sage" aria-labelledby="bildirim-biyometri-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 09</span>
-        <h2 id="yedekleme-baslik">Yedekleme, Dışa Aktarım ve Sistem Yedeği</h2>
-        <h3>Manuel yedek (<code>.cepyedek</code>)</h3>
-        <p>Yedek yalnızca siz başlattığınızda oluşturulur ve seçtiğiniz konuma <code>.cepyedek</code> uzantılı (<code>CPARBAK</code> biçiminde) tek bir dosya olarak kaydedilir. Varsayılan olarak şifrelidir. Şifreli yedek:</p>
+        <h2 id="bildirim-biyometri-baslik">Bildirimler, Uygulama Kilidi ve Widget'lar</h2>
         <ul>
-          <li>Veritabanını, yönetilen belgeleri ve eşya kapak görsellerini içerir,</li>
-          <li>Belirlediğiniz paroladan <strong>Argon2id</strong> (<code>64 MiB</code>, 3 yineleme, 1 paralellik) ile anahtar türetir ve <strong>AES-256-GCM</strong> ile şifreler,</li>
-          <li>Belgeleri önbellekte düz metin kopyası üretmeden doğrudan akışla şifreler; yedek veya geri yükleme sırasında dahili alanda tutulan geçici veritabanı çalışma dosyası işlem sonunda ve açılışta silinir.</li>
+          <li><strong>Hatırlatmalar</strong> telefonunuzda kurulur ve gösterilir; bunun için bir sunucu kullanılmaz. Pil tasarrufu yüzünden birkaç dakika sapabilir. Bildirim izni vermezseniz hatırlatmalar yalnızca uygulamanın içinde görünür.</li>
+          <li><strong>Uygulama kilidi</strong> telefonunuzun kendi parmak izi, yüz tanıma veya ekran kilidini kullanır. Homepapers parmak izinize veya yüz verinize erişmez.</li>
+          <li><strong>Kilit açıkken</strong> kilit ekranındaki bildirimler ayrıntı göstermez, ekran görüntüsü alınamaz ve uygulama son uygulamalar ekranında gizlenir. Ekran görüntüsü korumasını kilit kapalıyken de açabilirsiniz.</li>
+          <li><strong>Widget'lar</strong> yalnızca telefonunuzdaki kayıtları okur. Uygulama kilidi açıksa eşya ve hatırlatma adlarını varsayılan olarak gizler; bunu widget ayarlarından değiştirebilirsiniz.</li>
         </ul>
-        <h3>Yedek parolası</h3>
-        <p>Yedek parolasını bir kez belirlersiniz; elle ve otomatik yedek aynı parolayı kullanır ve sonraki yedeklerde parola sorulmaz. Parola cihazda, uygulamaya ait bir Android Keystore anahtarıyla şifrelenerek saklanır; düz metin olarak yazılmaz, Android sistem yedeğine dahil edilmez ve hiçbir yere gönderilmez. Yedekleme ekranında parmak izinizle veya telefonun ekran kilidiyle doğruladıktan sonra parolayı görebilir ya da değiştirebilirsiniz (ekran kilidi olmayan bir telefonda önce bir uyarı gösterilir); yeni parola sonraki yedeklere uygulanır, önceki yedekler eski parolayla açılır. Parola yalnızca arşivi tamamen sıfırladığınızda silinir. Yedeği başka bir telefona geri yüklerken bu parola gerekir. SEU Studios'un kurtarma sunucusu yoktur; telefonunuzu kaybeder ve parolayı da unutursanız şifreli yedeği açmak mümkün değildir.</p>
-        <h3>İsteğe bağlı şifresiz yedek</h3>
-        <p>Manuel yedekte isterseniz, her seferinde bir uyarıyı onaylayarak şifresiz bir <code>.cepyedek</code> dosyası da kaydedebilirsiniz; dosya adında "sifresiz" geçer. Bu dosya parola sormadan açılır: onu ele geçiren herkes faturalarınızı, seri numaralarını, fiyatları, adresleri ve taradığınız kimlik belgelerini okuyabilir. Şifresiz yedek yalnızca sizin seçtiğiniz yere kaydedilir; Homepapers onu hiçbir yere göndermez. Otomatik yedek her zaman şifrelidir. Şifresiz yedeği yalnızca ihtiyacınız olduğunda alıp güvenli bir yerde tutmanızı, işiniz bitince silmenizi öneririz.</p>
-        <p>Geri yükleme, yedek doğrulanıp önizlendikten sonra onayınızla atomik olarak uygulanır; kesinti olursa önceki arşivinize geri dönülür.</p>
-        <h3>İsteğe bağlı otomatik yedek</h3>
-        <p>Yedekleme ekranından otomatik yedeği açarsanız, Android klasör seçicisiyle seçtiğiniz klasöre uygulamadan çıkarken, son otomatik yedek 7 günden eskiyse ve arşivde kayıt varsa yedek parolanızla şifreli bir <code>.cepyedek</code> dosyası yazılır. En yeni 3 otomatik yedek tutulur; Homepapers yalnızca kendi oluşturduğu ve adı <code>Homepapers-auto-</code> (eski sürümlerde <code>CepArsiv-auto-</code>) ile başlayan dosyaları siler, elle aldığınız yedeklere dokunmaz.</p>
-        <p>Otomatik yedek yukarıdaki saklanan yedek parolasını kullanır. Otomatik yedeği kapattığınızda klasör izni bırakılır, parola kalır; arşivi tamamen sıfırladığınızda saklanan parola ve klasör izni silinir. Her iki durumda da klasördeki yedek dosyaları yerinde kalır. Seçtiğiniz klasör bir bulut depolama uygulamasına aitse dosyayı o uygulama kendi ayarlarına göre eşitler; Homepapers yedek için internete bağlanmaz.</p>
-        <h3>Şifresiz dışa aktarımlar (Raporlar ve QR etiketleri)</h3>
-        <p><strong>Hasar ve sigorta raporu:</strong> Seçtiğiniz ev veya oda için oluşturduğunuz bu PDF; eşyaların kapak fotoğraflarını (cihazda çözülerek), kategori, marka, model, seri numarası, alış tarihi ve fiyatı, garanti bitişi, konum ve bağlı belge adlarını şifresiz olarak içerir. Rapor yalnızca siz "Kaydet" veya "Paylaş" dediğinizde oluşturulur ve sizin seçtiğiniz yere gider.</p>
-        <p>Kendi isteğinizle oluşturduğunuz <strong>PDF Envanter Cetveli</strong> ve <strong>CSV dışa aktarım dosyaları</strong> yazdırılabilmesi ve tablo yazılımlarında açılabilmesi için şifrelenmez; seçtiğiniz filtrelere göre eşya adı, kategori, marka/model, barkod, seri numarası, satın alma tarihi ve fiyatı, garanti durumu, konum, bağlı belge başlıkları ve (CSV'de) notları okunabilir metin olarak içerir.</p>
-        <p>Eşya, oda ve saklama kutusu için üretilen <strong>QR etiketleri ve toplu A4 sayfaları</strong> da şifresiz PNG veya PDF olarak oluşturulur; ancak bunlarda yalnızca etiketin adı, konumu ve dahili Homepapers kodu bulunur (satın alma fiyatı, fatura tutarı veya belge içeriği yazılmaz). Paylaşım için önbellekte üretilen geçici çıktı dosyaları otomatik temizlenir; dışa kaydettiğiniz kopyaların güvenliği sizin ve seçtiğiniz hedefin sorumluluğundadır.</p>
-        <h3>Android sistem yedeği</h3>
-        <p>Uygulama yapılandırması <code>android:allowBackup="false"</code>, <code>android:fullBackupContent="false"</code> ve Android 12+ <code>dataExtractionRules</code> kuralları ile otomatik bulut yedeklemesini ve sistem cihazdan cihaza aktarımını devre dışı bırakır. Cihaz üreticilerinin kendine özgü harici taşıma araçlarının davranışı ilgili üreticiye bağlıdır.</p>
       </section>
 
-      <section id="silme" class="c-sage" aria-labelledby="silme-baslik">
+      <section id="yedekleme" class="c-amber" aria-labelledby="yedekleme-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 10</span>
-        <h2 id="silme-baslik">Veri Silme ve Saklama Süresi</h2>
-        <p>Verileriniz siz silene veya uygulamayı kaldırana kadar cihazınızda kalır; aile paylaşımını veya dışa aktarmayı siz kullanmadıkça başka yere gitmez. Silinmesi gereken bir Homepapers hesabı veya geliştirici sunucusu kaydı yoktur. Aile paylaşımındaki kopyalar öteki üyelerin telefonlarında ve Drive kullanılıyorsa kurucunun Drive klasöründe kalır. Eski sürümlerin istatistikleri için bkz. <a href="#istatistik">Kullanım İstatistikleri</a>.</p>
+        <h2 id="yedekleme-baslik">Yedekleme ve Dışa Aktarma</h2>
+        <h3>Yedek</h3>
         <ul>
-          <li>Eşya, belge, garanti, servis kaydı, konum ve hatırlatmaları uygulama içinden tek tek veya çoklu seçimle silebilirsiniz.</li>
-          <li>Bir eşyayı sildiğinizde ona bağlı belgeler ve hatırlatmalar otomatik silinmeyebilir; eşya ile bağlantıları kaldırılır. Bir belgeyi sildiğinizde, yönetilen şifreli dosya başka bir kayıt tarafından kullanılmıyorsa silinir. Arşivleme silme değildir.</li>
-          <li><strong>Ayarlar &gt; Depolama ve veri sıfırlama:</strong> Yönetilen belge ve kapak dosyalarını tek tek inceleyip silebilir veya çift onaylı <strong>"Tüm Yerel Arşivi Sıfırla"</strong> seçeneğiyle tüm veritabanı kayıtlarını, yönetilen belgeleri, kapak fotoğraflarını, geçici önbelleği, widget yapılandırmasını, yedek/geri yükleme zaman damgalarını ve otomatik yedek ayarını ve saklanan yedek parolasını (klasördeki yedek dosyaları kalır) tek işlemde kaldırabilirsiniz; bu işlem veritabanını yeniden düzenleyip WAL günlüğünü de temizler. (Uygulama kilidi, dil, tema, CSV ayırıcı tercihi ve kasa anahtar kökü uygulama içi sıfırlamada korunur.)</li>
-          <li>Android ayarlarından uygulama verilerini temizlemek veya uygulamayı kaldırmak, uygulamaya özel alandaki tüm yerel verileri ve anahtar başlığını kaldırır.</li>
-          <li>Daha önce dışa aktardığınız <code>.cepyedek</code>, PDF, CSV veya QR etiket dosyaları ile içe aktarırken seçtiğiniz orijinal kaynak dosyalar Homepapers tarafından silinmez; bunları bulundukları yerden ayrıca silmeniz gerekir.</li>
+          <li>Yedek, siz başlattığınızda veya otomatik yedeği açtığınızda oluşturulur ve yalnızca sizin seçtiğiniz yere tek bir <code>.cepyedek</code> dosyası olarak kaydedilir. İçinde kayıtlarınız, belgeleriniz ve fotoğraflarınız bulunur.</li>
+          <li>Yedek varsayılan olarak parolanızla şifrelenir. Parolayı bir kez belirlersiniz; telefonunuzda şifreli saklanır ve hiçbir yere gönderilmez. Parmak iziniz veya ekran kilidinizle doğrulayıp parolayı görebilir ya da değiştirebilirsiniz. Ekran kilidi olmayan bir telefonda önce bir uyarı gösterilir.</li>
+          <li>Yedeği başka bir telefona yüklerken bu parola gerekir. Parolayı unutur ve telefonunuzu da kaybederseniz şifreli yedeği biz de açamayız.</li>
+          <li>Otomatik yedeği açarsanız, seçtiğiniz klasöre en sık haftada bir şifreli yedek kaydedilir ve en yeni 3 otomatik yedek tutulur. Elle aldığınız yedeklere dokunulmaz. Klasör bir bulut uygulamasına aitse dosyayı o uygulama kendi kurallarına göre eşitler.</li>
         </ul>
-        <p>Silinen verilerin fiziksel depolama biriminden adli kurtarmaya karşı tamamen üzerine yazılması işletim sistemi ve donanım düzeyinde garanti edilemez.</p>
+        <h3>Şifresiz yedek</h3>
+        <p>Elle yedek alırken isterseniz, bir uyarıyı onaylayarak şifresiz bir dosya da kaydedebilirsiniz. Bu dosyayı ele geçiren herkes faturalarınızı, seri numaralarını, fiyatları, adresleri ve taradığınız kimlik belgelerini okuyabilir. Yalnızca gerektiğinde alıp güvenli bir yerde tutmanızı ve işiniz bitince silmenizi öneririz.</p>
+        <h3>Raporlar ve QR etiketleri</h3>
+        <p>Kendi isteğinizle oluşturduğunuz PDF raporlar, CSV tabloları ve QR etiketleri şifresizdir. Raporlar ve tablolar eşya adı, marka, model, seri numarası, fiyat, tarih, yer, bağlı belge adları gibi bilgileri; hasar raporu ayrıca fotoğrafları, CSV tablosu notlarınızı içerebilir. QR etiketinde yalnızca etiketin adı, yeri ve Homepapers kodu bulunur. Kaydettiğiniz veya paylaştığınız kopyaların güvenliği size aittir.</p>
+        <h3>Android'in kendi yedeği</h3>
+        <p>Homepapers kayıtları Android'in otomatik bulut yedeğine ve telefondan telefona aktarımına dahil edilmez. Telefon üreticilerinin kendi taşıma araçları farklı davranabilir.</p>
       </section>
 
-      <section id="guvenlik" class="c-amber" aria-labelledby="guvenlik-baslik">
+      <section id="silme" class="c-green" aria-labelledby="silme-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 11</span>
-        <h2 id="guvenlik-baslik">Veri Güvenliği</h2>
-        <p>Homepapers, yerel verileriniz için çok katmanlı bir koruma uygular:</p>
+        <h2 id="silme-baslik">Veri Silme ve Saklama Süresi</h2>
+        <p>Verileriniz siz silene veya uygulamayı kaldırana kadar telefonunuzda kalır. Silinmesi gereken bir Homepapers hesabı veya sunucu kaydı yoktur.</p>
         <ul>
-          <li>Verileriniz Android'in uygulama alanı yalıtımı ile diğer uygulamalardan ayrılır.</li>
-          <li>Yerel veritabanı (<code>SQLCipher AES-256</code>), yönetilen belgeler ve kapak fotoğrafları (<code>CPARDOC1 AES-256-GCM</code>) ile kasa anahtar kökü (Android Keystore) cihazda kalıcı olarak şifrelenir.</li>
-          <li>Uygulama Kilidi isteğe bağlı bir erişim kontrolüdür; depolama şifrelemesi ondan bağımsız olarak her zaman etkindir. Kilit açıkken biyometrik/ekran kilidi doğrulaması, <code>FLAG_SECURE</code>, kilit ekranı bildirim maskelemesi ve widget başlık gizleme devreye girer. Ekran görüntüsü koruması kilit kapalıyken de ayrıca açılabilir.</li>
-          <li>Manuel ve otomatik <code>.cepyedek</code> yedekleri varsayılan olarak <code>Argon2id + AES-256-GCM</code> ile yedek parolanızla şifrelenir; yedek parolası cihazda Android Keystore anahtarıyla şifreli saklanır. Yalnızca sizin uyarıyı onaylayarak aldığınız manuel yedek şifresizdir.</li>
+          <li>Kayıtları uygulamada tek tek veya topluca silebilirsiniz. Bir eşyayı sildiğinizde ona bağlı belgeler ve hatırlatmalar kalabilir; onları ayrıca silebilirsiniz.</li>
+          <li>Ayarlar &gt; Depolama ve veri sıfırlama bölümündeki "Tüm Yerel Arşivi Sıfırla" bütün kayıtları, belgeleri, fotoğrafları, otomatik yedek ayarını ve saklanan yedek parolasını siler. Dil, renk ve tema ile uygulama kilidi ayarı kalır.</li>
+          <li>Uygulamayı kaldırmak veya Android ayarlarından verilerini temizlemek telefondaki bütün Homepapers verilerini siler.</li>
+          <li>Daha önce kaydettiğiniz yedekler, raporlar ve etiketler ile eklediğiniz dosyaların özgün kopyaları silinmez; bunları bulundukları yerden siz silmelisiniz.</li>
+          <li>Aile paylaşımındaki kopyalar öteki üyelerin telefonlarında ve Drive kullanılıyorsa kurucunun Drive klasöründe kalır.</li>
+          <li>Eski sürümlerin istatistikleri için bkz. <a href="#istatistik">Eski Sürümlerdeki İstatistikler</a>.</li>
         </ul>
-        <p>Cihazınızda güçlü bir ekran kilidi kullanmanızı, sistem güncellemelerini yüklemenizi ve yedek parolanızı güvenli bir yerde saklamanızı öneririz. Hiçbir yazılım veya saklama yöntemi mutlak güvenlik garantisi veremez.</p>
+        <p>Silinen verilerin özel kurtarma araçlarıyla hiçbir şekilde geri getirilemeyeceği garanti edilemez.</p>
       </section>
 
-      <section id="destek" class="c-green" aria-labelledby="destek-baslik">
+      <section id="guvenlik" class="c-gold" aria-labelledby="guvenlik-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 12</span>
-        <h2 id="destek-baslik">Destek İletişimi ve Geri Bildirim</h2>
-        <p>Uygulamadaki <strong>Ayarlar &gt; Geri bildirim gönder</strong> seçeneği cihazınızdaki e-posta uygulamasını açar. Hazırlanan taslağa yalnızca uygulama sürümü, cihaz üreticisi ve modeli, Android sürümü ve uygulama dili eklenir; arşiv kayıtlarınız, belgeleriniz veya fotoğraflarınız eklenmez. Taslağı göndermeden önce görebilir, düzenleyebilir veya silebilirsiniz; e-posta yalnızca siz gönderirseniz bize ulaşır.</p>
-        <p>Destek veya gizlilik e-postası gönderdiğinizde e-posta adresiniz, mesajınız ve eklediğiniz bilgiler yalnızca talebinizi yanıtlamak için kullanılır ve bu amaç için gereken süre boyunca saklanır. E-postalar Gmail'e gelir; Google bunları Türkiye dışındaki sunucularda saklayabilir. Yazışmalarımızın silinmesini <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine yazarak isteyebilirsiniz; kullandığınız e-posta hizmet sağlayıcısının kendi saklama ve yedekleme kuralları ayrıca geçerlidir.</p>
-        <h3>Güncelleme denetimi (Google Play)</h3>
-        <p>Uygulama açıldığında veya yeniden öne geldiğinde Google Play'e yeni bir sürüm olup olmadığını sorar. Bu bağlantıyı cihazınızdaki Google Play kurar. Google'ın açıklamasına göre bunun için cihaz bilgileri, uygulama sürümü ve yüklü modüllerin listesi işlenir; veriler şifreli iletilir, üçüncü taraflara aktarılmaz ve belirli bir süre sonra silinir. Arşiv kayıtlarınız gönderilmez. Yeni sürüm varsa güncellemeniz önerilir; "Şimdilik devam et" ile kayıtlarınıza hemen ulaşabilirsiniz.</p>
-        <h3>Google Play uygulama içi değerlendirme</h3>
-        <p>Uygulamada birkaç başarılı kayıttan sonra (ilk kez en az 5 kayıttan sonra, en fazla 3 kez ve iki istek arasında en az 90 gün olacak şekilde) Google Play'in uygulama içi değerlendirme penceresi gösterilebilir. Bu zamanlamayı belirleyen sayaçlar yalnızca cihazınızda tutulur ve hiçbir yere gönderilmez. Pencere Homepapers tarafından değil, cihazınızdaki Google Play Store uygulaması tarafından çizilir ve yönetilir; Homepapers arşiv içeriklerinizi Google Play'e aktarmaz. Google Play pencerenin ne zaman gösterileceğine kendi kotasıyla karar verir ve hiç göstermeyebilir.</p>
-        <p>Değerlendirme yapmak isteğe bağlıdır. Bir puan veya yorum gönderirseniz bu veriler Google Play tarafından işlenir ve Google Play Store'da herkese açık bir değerlendirme olarak yayımlanır; bu süreç Google Play Hizmet Şartları'na tabidir. Değerlendirmenizi Google Play Store'daki hesabınızdan silebilirsiniz. Ayrıntılı bilgi: <a href="https://developer.android.com/guide/playcore/in-app-review#data-safety">Google Play In-App Reviews API veri güvenliği açıklaması</a>.</p>
-        <p class="note">Destek e-postasına parola, yedek parolası, şifreleme anahtarı veya hassas belge eklemeyin. Destek için arşivinizin tamamını göndermeniz istenmez.</p>
+        <h2 id="guvenlik-baslik">Veri Güvenliği</h2>
+        <p>Kayıtlarınız telefonda ve aileye giderken şifrelidir; yedekleriniz varsayılan olarak şifrelidir. Uygulama kilidini açarak ek bir koruma ekleyebilirsiniz.</p>
+        <p>Telefonunuzda güçlü bir ekran kilidi kullanmanızı, güncellemeleri yüklemenizi ve yedek parolanızı güvenli bir yerde saklamanızı öneririz. Hiçbir yazılım veya saklama yöntemi mutlak güvenlik garantisi veremez.</p>
       </section>
 
-      <section id="cocuklar" class="c-gold" aria-labelledby="cocuklar-baslik">
+      <section id="destek" class="c-clay" aria-labelledby="destek-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 13</span>
-        <h2 id="cocuklar-baslik">Çocukların Gizliliği</h2>
-        <p>Homepapers çocuklara yönelik olarak tasarlanmamıştır ve çocuklardan bilerek kişisel veri toplamaz; uygulama içerikleri, aile paylaşımı veya dışa aktarma kullanılmadıkça cihazda kalır. Çocukların destek iletişimine kişisel bilgi veya hassas belge eklememesi gerekir. Böyle bir gönderimle ilgili endişeniz varsa <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine yazabilirsiniz.</p>
+        <h2 id="destek-baslik">Destek, Güncelleme ve Değerlendirme</h2>
+        <h3>Destek e-postası</h3>
+        <p>"Geri bildirim gönder" telefonunuzdaki e-posta uygulamasını açar. Taslağa uygulama sürümü, telefonun markası ve modeli, Android sürümü ve uygulama dili eklenir; kayıtlarınız eklenmez. Taslağı görebilir ve değiştirebilirsiniz; e-posta yalnızca siz gönderirseniz bize ulaşır.</p>
+        <p>E-posta adresiniz ve mesajınız yalnızca talebinizi yanıtlamak için kullanılır ve bunun için gereken süre boyunca saklanır. E-postalar Gmail'e gelir; Google bunları Türkiye dışındaki sunucularda saklayabilir. Yazışmalarımızın silinmesini <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresinden isteyebilirsiniz.</p>
+        <p class="note">Destek e-postasına parola, yedek parolası veya hassas belge eklemeyin. Arşivinizi göndermeniz istenmez.</p>
+        <h3>Güncelleme denetimi</h3>
+        <p>Uygulama açıldığında veya yeniden öne geldiğinde Google Play'e yeni bir sürüm olup olmadığını sorar. Bu bağlantıyı telefonunuzdaki Google Play kurar. Google'ın açıklamasına göre bunun için cihaz bilgileri, uygulama sürümü ve uygulamanın yüklü parçalarının listesi işlenir; bilgiler şifreli iletilir, üçüncü taraflara aktarılmaz ve belirli bir süre sonra silinir. Kayıtlarınız gönderilmez. "Şimdilik devam et" ile güncellemeden de kayıtlarınıza ulaşabilirsiniz.</p>
+        <h3>Google Play değerlendirmesi</h3>
+        <p>Uygulama birkaç kayıttan sonra Google Play'in değerlendirme penceresini açabilir. Ne zaman soracağını belirleyen sayaçlar yalnızca telefonunuzda tutulur. Puan veya yorum vermek isteğe bağlıdır; verirseniz Google Play tarafından işlenir ve herkese açık yayımlanır. Değerlendirmenizi Google Play'den silebilirsiniz. Ayrıntılı bilgi: <a href="https://developer.android.com/guide/playcore/in-app-review#data-safety">Google'ın değerlendirme penceresi açıklaması</a>.</p>
       </section>
 
-      <section id="barindirma" class="c-clay" aria-labelledby="barindirma-baslik">
+      <section id="cocuklar" class="c-sage" aria-labelledby="cocuklar-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 14</span>
-        <h2 id="barindirma-baslik">Bu Sayfanın Barındırılması</h2>
-        <p>Bu sayfa GitHub Pages üzerinde barındırılır. GitHub, sayfaya erişimle ilgili teknik verileri (örneğin IP adresi) kendi gizlilik politikası kapsamında işleyebilir. Bu sayfada çerez, analitik, reklam veya harici JavaScript kullanılmaz.</p>
+        <h2 id="cocuklar-baslik">Çocukların Gizliliği</h2>
+        <p>Homepapers çocuklara yönelik tasarlanmamıştır ve çocuklardan bilerek kişisel veri toplamaz. Bir çocuğun bize kişisel bilgi gönderdiğini düşünüyorsanız <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine yazabilirsiniz.</p>
       </section>
 
-      <section id="kvkk" class="c-gold" aria-labelledby="kvkk-baslik">
+      <section id="barindirma" class="c-amber" aria-labelledby="barindirma-baslik">
+        <span class="file-tab" aria-hidden="true">DOSYA 15</span>
+        <h2 id="barindirma-baslik">Bu Sayfanın Barındırılması</h2>
+        <p>Bu sayfa GitHub'ın sunucularında durur. GitHub, sayfayı açanların teknik bilgilerini (örneğin internet adresi) kendi gizlilik politikasına göre işleyebilir. Bu sayfada çerez, istatistik veya reklam yoktur.</p>
+      </section>
+
+      <section id="kvkk" class="c-green" aria-labelledby="kvkk-baslik">
         <span class="file-tab" aria-hidden="true">KVKK</span>
         <h2 id="kvkk-baslik">KVKK Kapsamında Aydınlatma</h2>
         <ul>
@@ -318,14 +300,14 @@
         <p>Uygulamanın kullanım koşulları <a href="/homepapers-terms/">Kullanım Koşulları</a> sayfasındadır.</p>
       </section>
 
-      <section id="guncellemeler" class="c-sage" aria-labelledby="guncellemeler-baslik">
-        <span class="file-tab" aria-hidden="true">DOSYA 15</span>
+      <section id="guncellemeler" class="c-gold" aria-labelledby="guncellemeler-baslik">
+        <span class="file-tab" aria-hidden="true">DOSYA 16</span>
         <h2 id="guncellemeler-baslik">Politika Güncellemeleri</h2>
         <p>Uygulamanın özellikleri veya veri işleme biçimi değiştiğinde bu politikayı güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yayımlanır ve sayfanın başındaki "Son güncelleme" tarihi değiştirilir.</p>
       </section>
 
-      <section id="iletisim" class="c-amber" aria-labelledby="iletisim-baslik">
-        <span class="file-tab" aria-hidden="true">DOSYA 16</span>
+      <section id="iletisim" class="c-clay" aria-labelledby="iletisim-baslik">
+        <span class="file-tab" aria-hidden="true">DOSYA 17</span>
         <h2 id="iletisim-baslik">İletişim</h2>
         <p>Gizlilik, veri işleme veya bu politika hakkındaki soru ve talepleriniz için bize ulaşabilirsiniz:</p>
         <div class="contact-card">

@@ -78,7 +78,7 @@
         <li class="c-gold"><a href="#family">Family Sharing (Optional)</a></li>
         <li class="c-clay"><a href="#notifications-lock">Notifications, App Lock and Widgets</a></li>
         <li class="c-sage"><a href="#backup">Backup and Export</a></li>
-        <li class="c-amber"><a href="#support">Support, Updates and Ratings</a></li>
+        <li class="c-amber"><a href="#support">Support, Updates, Age Range and Ratings</a></li>
         <li class="c-green"><a href="#permissions">App Permissions</a></li>
         <li class="c-gold"><a href="#earlier-versions">Statistics in Version 2.6.0 and Earlier</a></li>
         <li class="c-clay"><a href="#deletion">Retention and Deletion</a></li>
@@ -106,7 +106,7 @@
   <li>SEU Studios has no server that stores your records. We cannot see them.</li>
   <li>The app is free. It has no ads, no in-app purchases, and no software that collects usage statistics or crash reports. Version 2.6.0 and earlier are described in <a href="#earlier-versions">section 12</a>.</li>
   <li>The app uses the internet and Wi-Fi only for optional <a href="#family">family sharing</a>.</li>
-  <li>Document scanning and the update check are handled by Google's services on your phone. What they may send to Google is in sections 5 and 10.</li>
+  <li>Document scanning, the update check and the age range question are handled by Google's services on your phone. What they may send to Google is in sections 5 and 10.</li>
 </ul>
       </section>
 
@@ -142,7 +142,7 @@
 <h3>Reading invoices and documents</h3>
 <p>Invoice details, Turkish e-invoice QR codes and the text inside documents are read on your phone; they are not sent to a server. The Google software that does this has a channel for sending technical information to Google; it is switched off in the app. Text kept for search is stored encrypted, is included in your backup and is deleted with the document.</p>
 <h3>Document scanning</h3>
-<p>"Scan Document" opens Google's scanner, which runs inside Google Play services on your phone. According to Google, scanned pictures are processed on the phone and are not sent to Google; but to monitor how the scanner works, this technical information may be sent, encrypted:</p><ul>
+<p>"Scan Document" and, since version 2.9.0, taking a photo of a receipt or invoice to be read ("Snap and save") open Google's scanner, which runs inside Google Play services on your phone. According to Google, scanned pictures are processed on the phone and are not sent to Google; but to monitor how the scanner works, this technical information may be sent, encrypted:</p><ul>
   <li>the phone's brand, model and Android version, and the Homepapers version,</li>
   <li>the scanner's speed, the settings used, the size of the picture (not its content) and error codes,</li>
   <li>an identifier for the device or the installation.</li>
@@ -205,7 +205,7 @@
 <ul>
   <li>A backup is made when you start it or if you turn on automatic backup, and is saved where you choose as a single file. It contains your records, documents and photos.</li>
   <li>A backup is encrypted with your password by default. You set the password once; it is stored encrypted on your phone. You need it to restore the backup on another phone; if you forget it and also lose your phone, we cannot open the backup either.</li>
-  <li>An automatic backup is saved to the folder you choose at most once a week, and the newest 3 automatic backups in the folder are kept, whichever phone made them. If you use automatic backup on more than one phone, choose a separate folder for each. Backups you made yourself are not touched. If the folder belongs to a cloud app, that app stores the file under its own rules.</li>
+  <li>An automatic backup is saved to the folder you choose at most once a week, and the newest 3 automatic backups of this phone are kept. Backups from another phone or an earlier installation and the ones you made yourself are not deleted; you delete the ones you do not want from the folder. If your records suddenly drop below half, the last backup from before the drop is also kept until your records recover. These rules came with 2.9.0: version 2.8.0 and earlier keep the newest 3 automatic backups in the folder, whichever phone made them. Automatic backups made by those versions are not deleted by themselves after the update. If the folder belongs to a cloud app, that app stores the file under its own rules.</li>
   <li>Restoring replaces the archive on the phone with the one in the backup. If family sharing is on, records deleted or changed in the family after the backup may be deleted or changed again at the next sync. To keep the backup's version, leave the family first, then restore.</li>
 </ul>
 <h3>Unencrypted backup</h3>
@@ -218,12 +218,14 @@
 
       <section id="support" class="c-amber" aria-labelledby="support-baslik">
         <span class="file-tab" aria-hidden="true">FILE 10</span>
-        <h2 id="support-baslik">Support, Updates and Ratings</h2>
+        <h2 id="support-baslik">Support, Updates, Age Range and Ratings</h2>
 <h3>Support e-mail</h3>
 <p>"Send feedback" opens your own e-mail app. The draft already contains the app version, the phone's brand and model, the Android version and the app language; your records are not added. The app itself sends nothing; you see the e-mail and send it.</p>
 <p class="note">Do not put passwords, your backup password or sensitive documents in a support e-mail. You will not be asked to send your archive.</p>
 <h3>Update check</h3>
 <p>When the app opens or comes back to the front, it asks Google Play whether there is a new version. Google Play on your phone makes this connection. <a href="https://developer.android.com/guide/playcore/in-app-updates" rel="noopener noreferrer">According to Google</a>, device information, the app version and the list of installed parts are used for this; the information is sent encrypted, not transferred to third parties and deleted after a set period. Your records are not sent. With "Continue for now" you can reach your records without updating.</p>
+<h3>Age range</h3>
+<p>Since version 2.9.0: in some countries and states the law requires apps to ask the store for age range information. The app asks Google Play; a range (for example 18 and over) comes back only where the law requires it. Google Play may show you its own window if needed. The information is not kept, does not reach us and changes nothing in the app.</p>
 <h3>Google Play rating</h3>
 <p>After you have saved a few records, the app may open Google Play's rating window. The counters that decide when to ask are kept on your phone. If you give a rating or comment, Google Play processes it and publishes it publicly; you can delete it there.</p>
 <h3>The Data safety section on our Google Play page</h3>
@@ -277,7 +279,7 @@
       <section id="rights" class="c-amber" aria-labelledby="rights-baslik">
         <span class="file-tab" aria-hidden="true">FILE 15</span>
         <h2 id="rights-baslik">Your Rights</h2>
-<p>Because your records are on your phone, you are the one who can see, correct and delete them; we have no copy. What follows is for the e-mails you share with us and for the family sharing, document scanner, update check information that goes to Google.</p>
+<p>Because your records are on your phone, you are the one who can see, correct and delete them; we have no copy. What follows is for the e-mails you share with us and for the family sharing, document scanner, update check and the age range information that goes to Google.</p>
 <h3>Which data, on which legal basis</h3>
 <div class="table"><table aria-label="Which data, on which legal basis">
 <thead><tr><th scope="col">Data</th><th scope="col">How it is obtained</th><th scope="col">Purpose</th><th scope="col">Legal basis</th></tr></thead>
@@ -287,6 +289,7 @@
 <tr><td data-label="Data">Technical information from the document scanner (phone model, Android and app version, speed and error information, an identifier for the device or the installation)</td><td data-label="How it is obtained">Google's scanner may obtain it automatically when you scan a document; it does not reach us</td><td data-label="Purpose">Running the scanner, and Google monitoring its speed and errors</td><td data-label="Legal basis">Legitimate interest: <span class="nw">KVKK art. 5/2-f</span>, <span class="nw">GDPR art. 6/1-f</span></td></tr>
 <tr><td data-label="Data">Update check (device information, app version, installed parts)</td><td data-label="How it is obtained">Google Play obtains it automatically; it does not reach us</td><td data-label="Purpose">Finding out whether there is a new version</td><td data-label="Legal basis">Performance of a contract: <span class="nw">KVKK art. 5/2-c</span>, <span class="nw">GDPR art. 6/1-b</span></td></tr>
 <tr><td data-label="Data">Tester e-mail</td><td data-label="How it is obtained">You give it to join a test</td><td data-label="Purpose">Access to the Homepapers test on Google Play; test invitations to other SEU Studios apps</td><td data-label="Legal basis">Performance of a contract: <span class="nw">KVKK art. 5/2-c</span>, <span class="nw">GDPR art. 6/1-b</span>. For invitations to other apps, legitimate interest: <span class="nw">KVKK art. 5/2-f</span>, <span class="nw">GDPR art. 6/1-f</span></td></tr>
+<tr><td data-label="Data">Age range (only where the law requires it)</td><td data-label="How it is obtained">Comes from Google Play; not kept, does not reach us</td><td data-label="Purpose">Following local age rules</td><td data-label="Legal basis">Legitimate interest: <span class="nw">KVKK art. 5/2-f</span>, <span class="nw">GDPR art. 6/1-f</span></td></tr>
 </tbody></table></div>
 <p>Statistics in earlier versions are described in <a href="#earlier-versions">section 12</a>, and retention periods in <a href="#deletion">section 13</a>.</p>
 <h3 id="kvkk">Your rights under KVKK</h3>
@@ -294,9 +297,9 @@
 <h3 id="gdpr">If you are in the European Union, the EEA or the United Kingdom (GDPR)</h3>
 <ul>
   <li><strong>Your rights:</strong> You have the right to access, correct, delete, restrict and port your data. Send your request to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>; it is answered free of charge within 30 days at the latest.</li>
-  <li><strong>Your right to object:</strong> You may object at any time to processing based on legitimate interest (support e-mail, the document scanner's technical information, test invitations to other apps). Our interest here is being able to answer you, offering a working document scanner and having our apps tested.</li>
+  <li><strong>Your right to object:</strong> You may object at any time to processing based on legitimate interest (support e-mail, the document scanner's technical information, test invitations to other apps, the age range question). Our interest here is being able to answer you, offering a working document scanner, following local age rules and having our apps tested.</li>
   <li><strong>Consent:</strong> Versions 2.5.1 and 2.6.0 asked for your consent to usage statistics (GDPR art. 6/1-a). You can withdraw it on the Settings screen of that version; updating the app also stops the sending. This does not affect processing before it.</li>
-  <li><strong>Is it mandatory?</strong> Writing to us, joining a test, and using family sharing or the document scanner are not mandatory. If you do not, only that feature or service is missing; the app still works. The update check runs when the app opens and cannot be switched off in the app.</li>
+  <li><strong>Is it mandatory?</strong> Writing to us, joining a test, and using family sharing or the document scanner are not mandatory. If you do not, only that feature or service is missing; the app still works. The update check and the age range question run when the app opens and cannot be switched off in the app.</li>
   <li><strong>Automated decisions:</strong> No decision is made about you based solely on automated systems that affects you legally or to a similar degree.</li>
   <li><strong>Where the data is:</strong> The family folder, e-mails and the test list are in Google's services; Google's servers may be outside Europe. The safeguards Google relies on for these transfers are <a href="https://policies.google.com/privacy/frameworks?hl=en" rel="noopener noreferrer">on its own page</a>. We read and answer the e-mails you write to us from Türkiye.</li>
   <li><strong>Complaints:</strong> You may complain to the data protection authority of the country you live in.</li>

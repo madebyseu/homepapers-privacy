@@ -78,7 +78,7 @@
         <li class="c-gold"><a href="#aile">Aile Paylaşımı (İsteğe Bağlı)</a></li>
         <li class="c-clay"><a href="#bildirim-kilit">Bildirimler, Uygulama Kilidi ve Widget'lar</a></li>
         <li class="c-sage"><a href="#yedekleme">Yedekleme ve Dışa Aktarma</a></li>
-        <li class="c-amber"><a href="#destek">Destek, Güncelleme ve Değerlendirme</a></li>
+        <li class="c-amber"><a href="#destek">Destek, Güncelleme, Yaş Aralığı ve Değerlendirme</a></li>
         <li class="c-green"><a href="#izinler">Uygulama İzinleri</a></li>
         <li class="c-gold"><a href="#eski-surumler">2.6.0 ve Önceki Sürümlerdeki İstatistikler</a></li>
         <li class="c-clay"><a href="#silme">Saklama Süresi ve Veri Silme</a></li>
@@ -106,7 +106,7 @@
   <li>SEU Studios'un kayıtlarınızı saklayan bir sunucusu yoktur. Kayıtlarınızı biz göremeyiz.</li>
   <li>Uygulama ücretsizdir. Reklam, uygulama içi satın alma, kullanım istatistiği ve çökme raporu toplayan bir yazılım yoktur. 2.6.0 ve önceki sürümler <a href="#eski-surumler">12. bölümde</a> anlatılır.</li>
   <li>Uygulama interneti ve Wi-Fi'yi yalnızca isteğe bağlı <a href="#aile">aile paylaşımı</a> için kullanır.</li>
-  <li>Belge tarama ve güncelleme kontrolü telefonunuzdaki Google hizmetleri tarafından yapılır. Bunların Google'a ne gönderebileceği 5. ve 10. bölümdedir.</li>
+  <li>Belge tarama, güncelleme kontrolü ve yaş aralığı sorusu telefonunuzdaki Google hizmetleri tarafından yapılır. Bunların Google'a ne gönderebileceği 5. ve 10. bölümdedir.</li>
 </ul>
       </section>
 
@@ -142,7 +142,7 @@
 <h3>Fatura ve belge okuma</h3>
 <p>Faturadaki bilgiler, e-Arşiv ve e-Fatura karekodları ve belgelerin içindeki yazı telefonunuzda okunur; bir sunucuya gönderilmez. Bu işi yapan Google yazılımının Google'a teknik bilgi gönderme kanalı uygulamada kapatılmıştır. Arama için saklanan yazı şifreli tutulur, yedeğinize dahil edilir ve belge silinince silinir.</p>
 <h3>Belge tarama</h3>
-<p>"Belge Tara" seçeneği Google'ın, telefonunuzdaki Google Play Hizmetleri içinde çalışan tarayıcısını açar. Google'ın açıklamasına göre taranan görüntüler telefonda işlenir ve Google'a gönderilmez; ancak tarayıcının çalışmasını izlemek için şu teknik bilgiler şifreli olarak gönderilebilir:</p><ul>
+<p>"Belge Tara" seçeneği ve 2.9.0 sürümünden beri fiş ya da faturayı okutmak için yapılan çekim ("Çek ve kaydet") Google'ın, telefonunuzdaki Google Play Hizmetleri içinde çalışan tarayıcısını açar. Google'ın açıklamasına göre taranan görüntüler telefonda işlenir ve Google'a gönderilmez; ancak tarayıcının çalışmasını izlemek için şu teknik bilgiler şifreli olarak gönderilebilir:</p><ul>
   <li>telefonun markası, modeli ve Android sürümü ile Homepapers'ın sürümü,</li>
   <li>tarayıcının hızı, kullanılan ayarlar, görüntünün boyutu (içeriği değil) ve hata kodları,</li>
   <li>cihazı ya da kurulumu tanımlayan bir kimlik numarası.</li>
@@ -205,7 +205,7 @@
 <ul>
   <li>Yedek, siz başlattığınızda ya da otomatik yedeği açtığınızda oluşturulur ve sizin seçtiğiniz yere tek bir dosya olarak kaydedilir. İçinde kayıtlarınız, belgeleriniz ve fotoğraflarınız bulunur.</li>
   <li>Yedek varsayılan olarak parolanızla şifrelenir. Parolayı bir kez belirlersiniz; telefonunuzda şifreli saklanır. Başka bir telefona yüklerken bu parola gerekir; unutur ve telefonunuzu da kaybederseniz yedeği biz de açamayız.</li>
-  <li>Otomatik yedek, seçtiğiniz klasöre en sık haftada bir kaydedilir ve klasördeki en yeni 3 otomatik yedek tutulur; yedeği hangi telefonun aldığına bakılmaz. Birden fazla telefonda otomatik yedek kullanıyorsanız her telefona ayrı klasör seçin. Elle aldığınız yedeklere dokunulmaz. Klasör bir bulut uygulamasına aitse dosyayı o uygulama kendi kurallarına göre saklar.</li>
+  <li>Otomatik yedek, seçtiğiniz klasöre en sık haftada bir kaydedilir ve bu telefonun en yeni 3 otomatik yedeği tutulur. Başka bir telefonun ya da önceki bir kurulumun yedekleri ve elle aldığınız yedekler silinmez; istemediklerinizi klasörden siz silersiniz. Kayıt sayınız birden yarının altına düşerse, düşüşten önceki son yedek de kayıtlarınız toparlanana kadar saklanır. Bu kurallar 2.9.0 ile geldi: 2.8.0 ve önceki sürümler klasördeki en yeni 3 otomatik yedeği tutar, yedeği hangi telefonun aldığına bakmaz. O sürümlerde alınmış otomatik yedekler, güncellemeden sonra kendiliğinden silinmez. Klasör bir bulut uygulamasına aitse dosyayı o uygulama kendi kurallarına göre saklar.</li>
   <li>Geri yükleme, telefondaki arşivi yedektekiyle değiştirir. Aile paylaşımı açıksa, yedekten sonra ailede silinen ya da değişen kayıtlar bir sonraki eşitlemede yine silinebilir ya da değişebilir. Yedekteki hâlini korumak için önce aileden ayrılıp sonra geri yükleyin.</li>
 </ul>
 <h3>Şifresiz yedek</h3>
@@ -218,12 +218,14 @@
 
       <section id="destek" class="c-amber" aria-labelledby="destek-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 10</span>
-        <h2 id="destek-baslik">Destek, Güncelleme ve Değerlendirme</h2>
+        <h2 id="destek-baslik">Destek, Güncelleme, Yaş Aralığı ve Değerlendirme</h2>
 <h3>Destek e-postası</h3>
 <p>"Geri bildirim gönder" kendi e-posta uygulamanızı açar. Taslakta uygulama sürümü, telefonun markası ve modeli, Android sürümü ve uygulama dili hazır gelir; kayıtlarınız eklenmez. Uygulama kendisi bir şey göndermez; e-postayı siz görüp gönderirsiniz.</p>
 <p class="note">Destek e-postasına parola, yedek parolası ya da hassas belge eklemeyin. Arşivinizi göndermeniz istenmez.</p>
 <h3>Güncelleme kontrolü</h3>
 <p>Uygulama açıldığında ya da yeniden öne geldiğinde Google Play'e yeni bir sürüm olup olmadığını sorar. Bu bağlantıyı telefonunuzdaki Google Play kurar. <a href="https://developer.android.com/guide/playcore/in-app-updates" rel="noopener noreferrer">Google'ın açıklamasına göre</a> bunun için cihaz bilgisi, uygulama sürümü ve kurulu parçaların listesi kullanılır; bilgiler şifreli iletilir, üçüncü taraflara aktarılmaz ve belirli bir süre sonra silinir. Kayıtlarınız gönderilmez. "Şimdilik devam et" ile güncellemeden de kayıtlarınıza ulaşabilirsiniz.</p>
+<h3>Yaş aralığı</h3>
+<p>2.9.0 sürümünden beri: bazı ülke ve eyaletlerde yasa, uygulamaların mağazadan yaş aralığı bilgisini istemesini gerektirir. Uygulama bunu Google Play'e sorar; yalnızca yasanın zorunlu kıldığı yerlerde bir aralık (örneğin 18 ve üzeri) gelir. Google Play gerekirse size kendi penceresini gösterebilir. Gelen bilgi saklanmaz, bize ulaşmaz ve uygulamada hiçbir şeyi değiştirmez.</p>
 <h3>Google Play değerlendirmesi</h3>
 <p>Uygulama birkaç kayıttan sonra Google Play'in değerlendirme penceresini açabilir. Ne zaman soracağını belirleyen sayaçlar telefonunuzda tutulur. Puan ya da yorum verirseniz Google Play işler ve herkese açık yayımlar; oradan silebilirsiniz.</p>
 <h3>Google Play sayfamızdaki Veri güvenliği bölümü</h3>
@@ -277,7 +279,7 @@
       <section id="haklar" class="c-amber" aria-labelledby="haklar-baslik">
         <span class="file-tab" aria-hidden="true">DOSYA 15</span>
         <h2 id="haklar-baslik">Haklarınız</h2>
-<p>Kayıtlarınız telefonunuzda olduğu için onları görme, düzeltme ve silme kontrolü sizdedir; bizde bir kopyası yoktur. Aşağıdakiler; bizimle paylaştığınız e-postalar ile Google'a giden aile paylaşımı, belge tarayıcısı, güncelleme kontrolü bilgileri içindir.</p>
+<p>Kayıtlarınız telefonunuzda olduğu için onları görme, düzeltme ve silme kontrolü sizdedir; bizde bir kopyası yoktur. Aşağıdakiler; bizimle paylaştığınız e-postalar ile Google'a giden aile paylaşımı, belge tarayıcısı, güncelleme kontrolü ve yaş aralığı sorusu bilgileri içindir.</p>
 <h3>Hangi veri, hangi hukuki sebeple</h3>
 <div class="table"><table aria-label="Hangi veri, hangi hukuki sebeple">
 <thead><tr><th scope="col">Veri</th><th scope="col">Nasıl alınır</th><th scope="col">Amaç</th><th scope="col">Hukuki sebep</th></tr></thead>
@@ -287,6 +289,7 @@
 <tr><td data-label="Veri">Belge tarayıcısının teknik bilgisi (telefonun modeli, Android ve uygulama sürümü, hız ve hata bilgisi, cihazı ya da kurulumu tanımlayan bir kimlik)</td><td data-label="Nasıl alınır">Belge taradığınızda Google'ın tarayıcısı otomatik olarak alabilir; bize ulaşmaz</td><td data-label="Amaç">Taramayı çalıştırmak, Google'ın hız ve hataları izlemesi</td><td data-label="Hukuki sebep">Meşru menfaat: <span class="nw">KVKK m.5/2-f</span>, <span class="nw">GDPR m.6/1-f</span></td></tr>
 <tr><td data-label="Veri">Güncelleme kontrolü (cihaz bilgisi, uygulama sürümü, kurulu parçalar)</td><td data-label="Nasıl alınır">Google Play otomatik olarak alır; bize ulaşmaz</td><td data-label="Amaç">Yeni sürüm olup olmadığını bulmak</td><td data-label="Hukuki sebep">Sözleşmenin ifası: <span class="nw">KVKK m.5/2-c</span>, <span class="nw">GDPR m.6/1-b</span></td></tr>
 <tr><td data-label="Veri">Testçi e-postası</td><td data-label="Nasıl alınır">Teste katılmak için siz verirsiniz</td><td data-label="Amaç">Homepapers'ın Google Play'deki testine erişim; diğer SEU Studios uygulamalarının test davetleri</td><td data-label="Hukuki sebep">Sözleşmenin ifası: <span class="nw">KVKK m.5/2-c</span>, <span class="nw">GDPR m.6/1-b</span>. Diğer uygulamaların davetleri için meşru menfaat: <span class="nw">KVKK m.5/2-f</span>, <span class="nw">GDPR m.6/1-f</span></td></tr>
+<tr><td data-label="Veri">Yaş aralığı (yalnızca yasanın zorunlu kıldığı yerlerde)</td><td data-label="Nasıl alınır">Google Play'den gelir; saklanmaz, bize ulaşmaz</td><td data-label="Amaç">Yerel yaş kurallarına uymak</td><td data-label="Hukuki sebep">Meşru menfaat: <span class="nw">KVKK m.5/2-f</span>, <span class="nw">GDPR m.6/1-f</span></td></tr>
 </tbody></table></div>
 <p>Eski sürümlerdeki istatistikler <a href="#eski-surumler">12. bölümde</a>, saklama süreleri <a href="#silme">13. bölümde</a> anlatılır.</p>
 <h3 id="kvkk">KVKK kapsamındaki haklarınız</h3>
@@ -294,9 +297,9 @@
 <h3 id="gdpr">Avrupa Birliği, AEA ya da Birleşik Krallık'taysanız (GDPR)</h3>
 <ul>
   <li><strong>Haklarınız:</strong> Verilerinize erişme, düzeltme, silme, işlenmesini kısıtlama ve taşıma haklarınız vardır. Talebinizi <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine gönderin; en geç 30 gün içinde ücretsiz cevaplanır.</li>
-  <li><strong>İtiraz hakkınız:</strong> Meşru menfaate dayanan işlemeye (destek e-postası, belge tarayıcısının teknik bilgisi, diğer uygulamaların test davetleri) dilediğiniz zaman itiraz edebilirsiniz. Buradaki menfaatimiz; size cevap verebilmek, çalışan bir belge tarayıcısı sunmak ve uygulamalarımızı test ettirebilmektir.</li>
+  <li><strong>İtiraz hakkınız:</strong> Meşru menfaate dayanan işlemeye (destek e-postası, belge tarayıcısının teknik bilgisi, diğer uygulamaların test davetleri, yaş aralığı sorusu) dilediğiniz zaman itiraz edebilirsiniz. Buradaki menfaatimiz; size cevap verebilmek, çalışan bir belge tarayıcısı sunmak, yerel yaş kurallarına uymak ve uygulamalarımızı test ettirebilmektir.</li>
   <li><strong>Rıza:</strong> 2.5.1 ve 2.6.0 sürümleri kullanım istatistiği için rızanızı sorardı (GDPR m.6/1-a). Rızanızı o sürümün Ayarlar ekranından geri çekebilirsiniz; uygulamayı güncellemek de bu gönderimi durdurur. Bu, öncesindeki işlemeyi etkilemez.</li>
-  <li><strong>Zorunlu mu?</strong> Bize yazmak, teste katılmak, aile paylaşımını ve belge tarayıcısını kullanmak zorunlu değildir. Yapmazsanız yalnızca o özellik ya da hizmet olmaz; uygulama yine çalışır. Güncelleme kontrolü uygulama açılınca yapılır ve uygulamadan kapatılamaz.</li>
+  <li><strong>Zorunlu mu?</strong> Bize yazmak, teste katılmak, aile paylaşımını ve belge tarayıcısını kullanmak zorunlu değildir. Yapmazsanız yalnızca o özellik ya da hizmet olmaz; uygulama yine çalışır. Güncelleme kontrolü ve yaş aralığı sorusu uygulama açılınca yapılır ve uygulamadan kapatılamaz.</li>
   <li><strong>Otomatik karar:</strong> Hakkınızda, yalnızca otomatik sistemlere dayanan ve sizi hukuken ya da benzer ölçüde etkileyen bir karar verilmez.</li>
   <li><strong>Veriler nerede:</strong> Aile klasörü, e-postalar ve test listesi Google'ın hizmetlerindedir; Google'ın sunucuları Avrupa dışında bulunabilir. Google'ın bu aktarımlarda dayandığı güvenceler <a href="https://policies.google.com/privacy/frameworks?hl=tr" rel="noopener noreferrer">kendi sayfasındadır</a>. Bize yazdığınız e-postaları Türkiye'den okur ve cevaplarız.</li>
   <li><strong>Şikâyet:</strong> Yaşadığınız ülkedeki veri koruma makamına şikâyette bulunabilirsiniz.</li>

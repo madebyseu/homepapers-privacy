@@ -28,7 +28,7 @@
 
   /* Folder tab colours, taken from the app palette. */
   --f-green: #2e5b45;
-  --f-gold: #9e6e2d;
+  --f-gold: #93652a;
   --f-clay: #7a5644;
   --f-sage: #4e5e53;
   --f-amber: #a65c17;
@@ -627,3 +627,28 @@ main {
 
 /* Alt bilgi bağlantıları: en az 44px dokunma alanı, satır yüksekliği değişmez */
 .site-footer a { display: inline-block; padding-block: 0.7rem; margin-block: -0.7rem; }
+
+/* Belge sekmeleri: gizlilik, KVKK, koşullar (1 Ocak 2027) */
+.pages { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.5rem; }
+.pages a { display: inline-flex; align-items: center; min-height: 48px; padding: 0.5rem 1rem; border-radius: 12px; background: rgba(244, 241, 234, 0.08); box-shadow: inset 0 0 0 1px rgba(244, 241, 234, 0.28); color: var(--ivory); font-weight: 600; text-decoration: none; }
+.pages a:hover { background: rgba(244, 241, 234, 0.16); color: var(--ivory); }
+.pages a[aria-current] { background: var(--ivory); box-shadow: none; color: var(--noir); }
+.hero { padding-top: 1.2rem; }
+
+/* Veri tablosu: dar ekranda her satır ayrı kart olur */
+.policy .table { margin: 0 0 0.9rem; }
+.policy table { width: 100%; border-collapse: collapse; font-size: 0.94rem; line-height: 1.5; }
+.policy th, .policy td { padding: 0.65rem; border: 1px solid var(--paper-edge); text-align: left; vertical-align: top; }
+.policy th { background: var(--code-bg); font-weight: 700; }
+.policy .nw { white-space: nowrap; }
+
+@media (max-width: 640px) {
+  .policy thead { position: absolute; left: -9999px; }
+  .policy table, .policy tbody, .policy tr, .policy td { display: block; }
+  .policy tr { margin-bottom: 0.9rem; border: 1px solid var(--paper-edge); border-radius: 12px; overflow: hidden; }
+  .policy td { border: 0; border-bottom: 1px solid var(--paper-edge); }
+  .policy td:last-child { border-bottom: 0; }
+  .policy td::before { content: attr(data-label); display: block; font-weight: 700; }
+}
+
+@media print { .pages { display: none; } }

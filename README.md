@@ -1,18 +1,17 @@
 # homepapers-privacy
 
-Homepapers (eski adıyla CepArşiv) Android uygulamasının (`com.seustudios.ceparsiv`) Türkçe ve İngilizce gizlilik politikası web sitesi. Geliştirici/yayıncı: SEU Studios.
+Homepapers (eski adıyla CepArşiv) Android uygulamasının (`com.seustudios.ceparsiv`) gizlilik politikası, KVKK aydınlatma metni ve kullanım koşulları (Türkçe ve İngilizce). Geliştirici/yayıncı: SEU Studios.
 
 ## Amaç
 
-Bu depo, Google Play Console'da gizlilik politikası adresi olarak kullanılacak tek sayfalık statik siteyi içerir. Depo kökündeki `index.html` doğrudan gizlilik politikasını gösterir.
+Google Play Console'daki gizlilik politikası adresi bu depodan yayınlanır. Kökteki `index.html` gizlilik politikasıdır; `kvkk/` ve `terms/` öteki iki belge, `en/` İngilizceleridir. Sayfalarda geliştiricinin adı yazdığı için `noindex` etiketi vardır.
 
 ## Yayın adresi
 
-GitHub Pages etkinleştirildiğinde politika şu adreste yayımlanacaktır:
+Sayfalar şu adreste yayındadır:
 
 <https://seustudios.com/homepapers-privacy/> (eski adres `seustudios.com/ceparsiv-privacy/` ve `madebyseu.github.io/ceparsiv-privacy/` buraya yönlenir)
 
-> GitHub Pages henüz etkin değilse bu adres gelecekteki yayın adresidir.
 
 ## GitHub Pages ile yayınlama
 
@@ -33,10 +32,11 @@ Site GitHub Pages'in Jekyll derlemesiyle yayınlanır. `index.html` ve `assets/`
 
 ```text
 .
-├── index.html            # Gizlilik politikası (ana sayfa)
-├── assets/
-│   └── css/
-│       └── style.css     # Site stilleri
+├── index.html          # Gizlilik politikası (TR)
+├── kvkk/index.html     # KVKK aydınlatma metni (TR)
+├── terms/index.html    # Kullanım koşulları (TR)
+├── en/                 # Aynı üç sayfanın İngilizcesi
+├── assets/             # Stil ve simge
 ├── _config.yml         # Jekyll ayarı: README.md siteye konmaz
 └── README.md
 ```

@@ -129,8 +129,8 @@
 <p>Kayıtlarınız, belgeleriniz ve fotoğraflarınız uygulamanın kendi alanında şifreli saklanır. Uygulama kilidini kullanmasanız da şifreleme açıktır.</p><ul>
   <li>Şifreyi açan anahtar telefonunuzun kendi güvenli alanıyla korunur ve telefonunuzdan çıkmaz.</li>
   <li>Belgeleri uygulamanın kendi görüntüleyicisinde açabilirsiniz; bunun için başka uygulamaya kopya verilmez.</li>
-  <li>Bir belgeyi başka uygulamada açmak için hazırlanan geçici kopya, Homepapers'tan her çıkışınızda ve her açılışta silinir.</li>
-  <li>Kaydetmediğiniz çekimler ve taramalar, bir günü geçtiyse uygulamanın sonraki açılışında silinir.</li>
+  <li>Bir belgeyi başka uygulamada açtığınızda ya da paylaştığınızda şifresiz, geçici bir kopya hazırlanır. Öteki uygulama okuyabilsin diye hemen silinmez; Homepapers'a dönüp yeniden çıktığınızda ya da uygulama bir sonraki kez baştan açıldığında silinir.</li>
+  <li>Kaydetmediğiniz çekimler ve taramalar, bir günü geçtiyse uygulamanın sonraki açılışında silinir. Bunlar ile paylaşmak için hazırlanan raporlar ve etiketler, silinene kadar uygulamanın kendi alanında şifresiz durur.</li>
 </ul>
       </section>
 
@@ -179,12 +179,12 @@
 <ul>
   <li>Kurucu Google Drive'ı açarsa Google hesabıyla giriş yapılır. Seçtiğiniz hesap telefonda hatırlanır.</li>
   <li>Homepapers, Drive'ınızda yalnızca kendi oluşturduğu ya da sizin seçtiğiniz dosyaları görebilir.</li>
-  <li>Kayıtlar kurucunun Drive'ındaki bir klasörde şifreli durur. Google dosyaların içeriğini okuyamaz; klasör ve dosya adlarını, boyutlarını, zamanlarını ve klasörün paylaşıldığı Google adreslerini görür. 2.6.0 ve önceki sürümlerde açılan klasörün adında aile adı da bulunur.</li>
+  <li>Kayıtlar kurucunun Drive'ındaki bir klasörde şifreli durur. Kurucu Drive'ı açtıysa, Drive kullanmayan üyelerin kayıtları da bu klasöre konur. Google dosyaların içeriğini okuyamaz; klasör ve dosya adlarını, boyutlarını, zamanlarını ve klasörün paylaşıldığı Google adreslerini görür. 2.6.0 ve önceki sürümlerde açılan klasörün adında aile adı da bulunur.</li>
   <li>Klasör, kurucunun yazdığı Google adresleriyle paylaşılır. Üyeler orada birbirlerinin Google hesaplarını görebilir. Drive daveti 3 gün geçerlidir.</li>
   <li>Uygulama açılınca, öne gelince ya da bir değişiklikten sonra Drive'a bağlanır. Belgeler ve fotoğraflar, mobil veriye izin vermedikçe Wi-Fi bekler.</li>
 </ul><p>Aile kayıtlarını açan anahtar aile telefonlarında durur; bizde yoktur, bu yüzden kayıtları biz okuyamayız. Google hesabınız ve Google Drive için <a href="https://policies.google.com/privacy?hl=tr" rel="noopener noreferrer">Google'ın gizlilik politikası</a> geçerlidir.</p>
 <h3>Ayrılma ve silme</h3>
-<p>Aileden ayrılırsanız, çıkarılırsanız ya da uygulamayı tamamen sıfırlarsanız eşitleme durur. Ayrılma ve çıkarılmada kayıtlarınız telefonunuzda kalır. Ayrılan telefon, kurucunun onu listeden çıkarabilmesi için son bir not bırakır; bir üye çıkınca Drive paylaşımını uygulama kaldırır. Drive'daki dosyalar, kurucu klasörü uygulamadaki "Google Drive'daki aile klasörünü sil" ile ya da Google Drive'da silene kadar orada kalır. Uygulamanın Google hesabınızdaki iznini <strong>Google Hesabı &gt; Üçüncü taraf bağlantıları</strong> bölümünden kaldırabilirsiniz.</p>
+<p>Aileden ayrılırsanız, çıkarılırsanız ya da uygulamayı tamamen sıfırlarsanız eşitleme durur. Ayrılma ve çıkarılmada kayıtlarınız telefonunuzda kalır. Ayrılan telefon, kurucunun onu listeden çıkarabilmesi için son bir not bırakır; not ulaşamazsa kurucunun sizi listeden elle çıkarması gerekir. Bir üye çıkınca Drive paylaşımı, kurucunun telefonu internete bağlandığında kalkar. Drive'daki dosyalar, kurucu klasörü uygulamadaki "Google Drive'daki aile klasörünü sil" ile ya da Google Drive'da silene kadar orada kalır. Kurucuysanız ayrılmadan ya da uygulamayı sıfırlamadan önce bu klasörü silin; sonra yalnızca Google Drive'dan silebilirsiniz. Uygulamanın Google hesabınızdaki iznini <strong>Google Hesabı &gt; Üçüncü taraf bağlantıları</strong> bölümünden kaldırabilirsiniz.</p>
       </section>
 
       <section id="bildirim-kilit" class="c-clay" aria-labelledby="bildirim-kilit-baslik">
@@ -205,7 +205,8 @@
 <ul>
   <li>Yedek, siz başlattığınızda ya da otomatik yedeği açtığınızda oluşturulur ve sizin seçtiğiniz yere tek bir dosya olarak kaydedilir. İçinde kayıtlarınız, belgeleriniz ve fotoğraflarınız bulunur.</li>
   <li>Yedek varsayılan olarak parolanızla şifrelenir. Parolayı bir kez belirlersiniz; telefonunuzda şifreli saklanır. Başka bir telefona yüklerken bu parola gerekir; unutur ve telefonunuzu da kaybederseniz yedeği biz de açamayız.</li>
-  <li>Otomatik yedek, seçtiğiniz klasöre en sık haftada bir kaydedilir ve en yeni 3 otomatik yedek tutulur. Elle aldığınız yedeklere dokunulmaz. Klasör bir bulut uygulamasına aitse dosyayı o uygulama kendi kurallarına göre saklar.</li>
+  <li>Otomatik yedek, seçtiğiniz klasöre en sık haftada bir kaydedilir ve klasördeki en yeni 3 otomatik yedek tutulur; yedeği hangi telefonun aldığına bakılmaz. Birden fazla telefonda otomatik yedek kullanıyorsanız her telefona ayrı klasör seçin. Elle aldığınız yedeklere dokunulmaz. Klasör bir bulut uygulamasına aitse dosyayı o uygulama kendi kurallarına göre saklar.</li>
+  <li>Geri yükleme, telefondaki arşivi yedektekiyle değiştirir. Aile paylaşımı açıksa, yedekten sonra ailede silinen ya da değişen kayıtlar bir sonraki eşitlemede yine silinebilir ya da değişebilir. Yedekteki hâlini korumak için önce aileden ayrılıp sonra geri yükleyin.</li>
 </ul>
 <h3>Şifresiz yedek</h3>
 <p>Elle yedek alırken, bir uyarıyı onaylayarak şifresiz bir dosya da kaydedebilirsiniz. Bu dosyayı ele geçiren herkes faturalarınızı, seri numaralarını, fiyatları ve taradığınız kimlik belgelerini okuyabilir. Yalnızca gerektiğinde almanızı ve işiniz bitince silmenizi öneririz.</p>
@@ -226,7 +227,7 @@
 <h3>Google Play değerlendirmesi</h3>
 <p>Uygulama birkaç kayıttan sonra Google Play'in değerlendirme penceresini açabilir. Ne zaman soracağını belirleyen sayaçlar telefonunuzda tutulur. Puan ya da yorum verirseniz Google Play işler ve herkese açık yayımlar; oradan silebilirsiniz.</p>
 <h3>Google Play sayfamızdaki Veri güvenliği bölümü</h3>
-<p>Orada görünen <strong>e-posta adresi</strong>, aile paylaşımında Google Drive'ı kullanırsanız Google'a giden Google adresleri içindir. <strong>Teşhis, performans ve cihaz kimliği</strong> satırları belge tarayıcısından ve güncelleme kontrolünden gelir.</p>
+<p>Orada görünen <strong>e-posta adresi</strong>, aile paylaşımında Google Drive açılırsa Google'a giden Google adresleri içindir. <strong>Teşhis, performans ve cihaz kimliği</strong> satırları belge tarayıcısından ve güncelleme kontrolünden gelir.</p>
       </section>
 
       <section id="izinler" class="c-green" aria-labelledby="izinler-baslik">
@@ -282,7 +283,7 @@
 <thead><tr><th scope="col">Veri</th><th scope="col">Nasıl alınır</th><th scope="col">Amaç</th><th scope="col">Hukuki sebep</th></tr></thead>
 <tbody>
 <tr><td data-label="Veri">Destek ya da geri bildirim e-postası (adresiniz, yazdıklarınız; uygulamadan yazarsanız taslaktaki uygulama sürümü, telefonun markası ve modeli, Android sürümü ve uygulama dili)</td><td data-label="Nasıl alınır">Siz bize yazarsınız</td><td data-label="Amaç">Size cevap vermek ve sorunu çözmek</td><td data-label="Hukuki sebep">Meşru menfaat: <span class="nw">KVKK m.5/2-f</span>, <span class="nw">GDPR m.6/1-f</span></td></tr>
-<tr><td data-label="Veri">Aile paylaşımında Google Drive: seçtiğiniz Google hesabı, davet için yazılan Google adresleri, ailenin şifreli dosyaları ile klasör ve dosyaların adı, boyutu ve zamanı</td><td data-label="Nasıl alınır">Aile paylaşımında Google Drive'ı siz açarsanız ya da Drive'lı bir davete katılırsanız uygulama Google'a gönderir; bize ulaşmaz</td><td data-label="Amaç">Uzaktaki aile telefonlarını eşitlemek</td><td data-label="Hukuki sebep">Sözleşmenin ifası: <span class="nw">KVKK m.5/2-c</span>, <span class="nw">GDPR m.6/1-b</span></td></tr>
+<tr><td data-label="Veri">Aile paylaşımında Google Drive: seçtiğiniz Google hesabı, davet için yazılan Google adresleri, ailenin şifreli dosyaları ile klasör ve dosyaların adı, boyutu ve zamanı</td><td data-label="Nasıl alınır">Kurucu Google Drive'ı açarsa ailenin şifreli dosyaları Google'a gider; Drive kullanmayan üyelerin kayıtlarını da kurucunun telefonu gönderir. Google adresiniz, Google ile giriş yaparsanız ya da kurucu sizi davet etmek için yazarsa gider. Bize ulaşmaz</td><td data-label="Amaç">Uzaktaki aile telefonlarını eşitlemek</td><td data-label="Hukuki sebep">Sözleşmenin ifası: <span class="nw">KVKK m.5/2-c</span>, <span class="nw">GDPR m.6/1-b</span></td></tr>
 <tr><td data-label="Veri">Belge tarayıcısının teknik bilgisi (telefonun modeli, Android ve uygulama sürümü, hız ve hata bilgisi, cihazı ya da kurulumu tanımlayan bir kimlik)</td><td data-label="Nasıl alınır">Belge taradığınızda Google'ın tarayıcısı otomatik olarak alabilir; bize ulaşmaz</td><td data-label="Amaç">Taramayı çalıştırmak, Google'ın hız ve hataları izlemesi</td><td data-label="Hukuki sebep">Meşru menfaat: <span class="nw">KVKK m.5/2-f</span>, <span class="nw">GDPR m.6/1-f</span></td></tr>
 <tr><td data-label="Veri">Güncelleme kontrolü (cihaz bilgisi, uygulama sürümü, kurulu parçalar)</td><td data-label="Nasıl alınır">Google Play otomatik olarak alır; bize ulaşmaz</td><td data-label="Amaç">Yeni sürüm olup olmadığını bulmak</td><td data-label="Hukuki sebep">Sözleşmenin ifası: <span class="nw">KVKK m.5/2-c</span>, <span class="nw">GDPR m.6/1-b</span></td></tr>
 <tr><td data-label="Veri">Testçi e-postası</td><td data-label="Nasıl alınır">Teste katılmak için siz verirsiniz</td><td data-label="Amaç">Homepapers'ın Google Play'deki testine erişim; diğer SEU Studios uygulamalarının test davetleri</td><td data-label="Hukuki sebep">Sözleşmenin ifası: <span class="nw">KVKK m.5/2-c</span>, <span class="nw">GDPR m.6/1-b</span>. Diğer uygulamaların davetleri için meşru menfaat: <span class="nw">KVKK m.5/2-f</span>, <span class="nw">GDPR m.6/1-f</span></td></tr>

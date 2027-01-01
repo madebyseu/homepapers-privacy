@@ -129,8 +129,8 @@
 <p>Your records, documents and photos are stored encrypted in the app's own space. Encryption is on even if you do not use the app lock.</p><ul>
   <li>The key that opens them is protected by your phone's own secure storage and does not leave your phone.</li>
   <li>You can open documents in the app's own viewer; no copy is given to another app for that.</li>
-  <li>The temporary copy made to open a document in another app is deleted every time you leave Homepapers and every time it starts.</li>
-  <li>Photos and scans you do not save are deleted the next time the app starts, once they are more than a day old.</li>
+  <li>When you open a document in another app or share it, a temporary unencrypted copy is made. It is not deleted at once, so that the other app can read it; it is deleted when you return to Homepapers and leave again, or the next time the app starts.</li>
+  <li>Photos and scans you do not save are deleted the next time the app starts, once they are more than a day old. Until they are deleted, these and the reports and labels made for sharing stay unencrypted in the app's own space.</li>
 </ul>
       </section>
 
@@ -179,12 +179,12 @@
 <ul>
   <li>If the founder turns on Google Drive, you sign in with a Google account. The account you choose is remembered on the phone.</li>
   <li>In your Drive, Homepapers can see only the files it created or that you select.</li>
-  <li>Records are kept encrypted in a folder in the founder's Drive. Google cannot read the contents of the files; it sees folder and file names, sizes, times and the Google addresses the folder is shared with. A folder made by version 2.6.0 or earlier also has the family's name in its name.</li>
+  <li>Records are kept encrypted in a folder in the founder's Drive. If the founder turned on Drive, the records of members who do not use Drive are put in this folder too. Google cannot read the contents of the files; it sees folder and file names, sizes, times and the Google addresses the folder is shared with. A folder made by version 2.6.0 or earlier also has the family's name in its name.</li>
   <li>The folder is shared with the Google addresses the founder types. Members can see each other's Google accounts there. A Drive invite is valid for 3 days.</li>
   <li>The app connects to Drive when it opens, comes to the front or after a change. Documents and photos wait for Wi-Fi unless you allow mobile data.</li>
 </ul><p>The key that opens the family's records is kept on the family's phones; we do not have it, so we cannot read the records. <a href="https://policies.google.com/privacy?hl=en" rel="noopener noreferrer">Google's privacy policy</a> applies to your Google account and Google Drive.</p>
 <h3>Leaving and deleting</h3>
-<p>If you leave the family, are removed or reset the app completely, syncing stops. When you leave or are removed, your records stay on your phone. A phone that leaves first leaves a last note so that the founder can take it off the list; when a member goes, the app ends their Drive share. The files in Drive stay there until the founder deletes the folder with "Delete the family folder in Google Drive" in the app or in Google Drive. You can remove the app's access to your Google account in <strong>Google Account &gt; Third-party connections</strong>.</p>
+<p>If you leave the family, are removed or reset the app completely, syncing stops. When you leave or are removed, your records stay on your phone. A phone that leaves first leaves a last note so that the founder can take it off the list; if the note does not arrive, the founder has to remove you by hand. When a member goes, the Drive share ends once the founder's phone is online. The files in Drive stay there until the founder deletes the folder with "Delete the family folder in Google Drive" in the app or in Google Drive. If you are the founder, delete this folder before you leave or reset the app; afterwards you can delete it only in Google Drive. You can remove the app's access to your Google account in <strong>Google Account &gt; Third-party connections</strong>.</p>
       </section>
 
       <section id="notifications-lock" class="c-clay" aria-labelledby="notifications-lock-baslik">
@@ -205,7 +205,8 @@
 <ul>
   <li>A backup is made when you start it or if you turn on automatic backup, and is saved where you choose as a single file. It contains your records, documents and photos.</li>
   <li>A backup is encrypted with your password by default. You set the password once; it is stored encrypted on your phone. You need it to restore the backup on another phone; if you forget it and also lose your phone, we cannot open the backup either.</li>
-  <li>An automatic backup is saved to the folder you choose at most once a week, and the newest 3 automatic backups are kept. Backups you made yourself are not touched. If the folder belongs to a cloud app, that app stores the file under its own rules.</li>
+  <li>An automatic backup is saved to the folder you choose at most once a week, and the newest 3 automatic backups in the folder are kept, whichever phone made them. If you use automatic backup on more than one phone, choose a separate folder for each. Backups you made yourself are not touched. If the folder belongs to a cloud app, that app stores the file under its own rules.</li>
+  <li>Restoring replaces the archive on the phone with the one in the backup. If family sharing is on, records deleted or changed in the family after the backup may be deleted or changed again at the next sync. To keep the backup's version, leave the family first, then restore.</li>
 </ul>
 <h3>Unencrypted backup</h3>
 <p>When you make a backup yourself you can also, after confirming a warning, save an unencrypted file. Anyone who gets that file can read your invoices, serial numbers, prices and scanned ID documents. We recommend making one only when you need it and deleting it when you are done.</p>
@@ -226,7 +227,7 @@
 <h3>Google Play rating</h3>
 <p>After you have saved a few records, the app may open Google Play's rating window. The counters that decide when to ask are kept on your phone. If you give a rating or comment, Google Play processes it and publishes it publicly; you can delete it there.</p>
 <h3>The Data safety section on our Google Play page</h3>
-<p>The <strong>email address</strong> shown there is for the Google addresses that go to Google if you use Google Drive in family sharing. The <strong>diagnostics, performance and device ID</strong> rows come from the document scanner and the update check.</p>
+<p>The <strong>email address</strong> shown there is for the Google addresses that go to Google if Google Drive is turned on in family sharing. The <strong>diagnostics, performance and device ID</strong> rows come from the document scanner and the update check.</p>
       </section>
 
       <section id="permissions" class="c-green" aria-labelledby="permissions-baslik">
@@ -282,7 +283,7 @@
 <thead><tr><th scope="col">Data</th><th scope="col">How it is obtained</th><th scope="col">Purpose</th><th scope="col">Legal basis</th></tr></thead>
 <tbody>
 <tr><td data-label="Data">Support or feedback e-mail (your address and message; if you write from the app, also the app version, the phone's brand and model, the Android version and the app language in the draft)</td><td data-label="How it is obtained">You write to us</td><td data-label="Purpose">Answering you and solving the problem</td><td data-label="Legal basis">Legitimate interest: <span class="nw">KVKK art. 5/2-f</span>, <span class="nw">GDPR art. 6/1-f</span></td></tr>
-<tr><td data-label="Data">Google Drive in family sharing: the Google account you choose, the Google addresses typed for invites, the family's encrypted files, and the names, sizes and times of the folder and files</td><td data-label="How it is obtained">The app sends it to Google if you turn on Google Drive in family sharing or join through a Drive invite; it does not reach us</td><td data-label="Purpose">Syncing family phones that are away</td><td data-label="Legal basis">Performance of a contract: <span class="nw">KVKK art. 5/2-c</span>, <span class="nw">GDPR art. 6/1-b</span></td></tr>
+<tr><td data-label="Data">Google Drive in family sharing: the Google account you choose, the Google addresses typed for invites, the family's encrypted files, and the names, sizes and times of the folder and files</td><td data-label="How it is obtained">If the founder turns on Google Drive, the family's encrypted files go to Google; the founder's phone also sends the records of members who do not use Drive. Your Google address goes if you sign in with Google or if the founder types it to invite you. It does not reach us</td><td data-label="Purpose">Syncing family phones that are away</td><td data-label="Legal basis">Performance of a contract: <span class="nw">KVKK art. 5/2-c</span>, <span class="nw">GDPR art. 6/1-b</span></td></tr>
 <tr><td data-label="Data">Technical information from the document scanner (phone model, Android and app version, speed and error information, an identifier for the device or the installation)</td><td data-label="How it is obtained">Google's scanner may obtain it automatically when you scan a document; it does not reach us</td><td data-label="Purpose">Running the scanner, and Google monitoring its speed and errors</td><td data-label="Legal basis">Legitimate interest: <span class="nw">KVKK art. 5/2-f</span>, <span class="nw">GDPR art. 6/1-f</span></td></tr>
 <tr><td data-label="Data">Update check (device information, app version, installed parts)</td><td data-label="How it is obtained">Google Play obtains it automatically; it does not reach us</td><td data-label="Purpose">Finding out whether there is a new version</td><td data-label="Legal basis">Performance of a contract: <span class="nw">KVKK art. 5/2-c</span>, <span class="nw">GDPR art. 6/1-b</span></td></tr>
 <tr><td data-label="Data">Tester e-mail</td><td data-label="How it is obtained">You give it to join a test</td><td data-label="Purpose">Access to the Homepapers test on Google Play; test invitations to other SEU Studios apps</td><td data-label="Legal basis">Performance of a contract: <span class="nw">KVKK art. 5/2-c</span>, <span class="nw">GDPR art. 6/1-b</span>. For invitations to other apps, legitimate interest: <span class="nw">KVKK art. 5/2-f</span>, <span class="nw">GDPR art. 6/1-f</span></td></tr>
